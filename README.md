@@ -19,18 +19,143 @@ Un archivo `.sav` es el formato nativo de **SPSS** (Statistical Package for the 
 - **Formato**: Encuesta de satisfacción y bienestar
 
 ### Estructura del Contenido
-El archivo contiene lo que parece ser una **encuesta de satisfacción de vida y bienestar**, con variables que incluyen:
+El archivo contiene lo que es una **Encuesta de Satisfacción de Vida y Bienestar** con las siguientes características:
 
-#### 🏷️ Variables Principales Identificadas:
-- **Variables de identificación**: `SbjNum` (folio), `Date` (fecha), `Duration` (duración)
-- **Variables de satisfacción**: `Q_1` (satisfacción con la vida), `Q_2` (calidad de vida), `Q_3` (felicidad)
-- **Variables demográficas**: Sexo, edad, ingresos, escolaridad, actividad principal
-- **Variables de salud**: Enfermedades, condiciones médicas
-- **Variables específicas del estudio**: Múltiples preguntas numeradas (Q_4 a Q_N)
+#### � Variables Principales de Satisfacción:
+- **Q_1**: Satisfacción general con la vida (escala 1-5)
+  - Media: 4.37/5 (Alto nivel de satisfacción)
+  - 58% reporta estar "Muy satisfecho"
+- **Q_2**: Calificación de calidad de vida (escala 1-5)
+  - Media: 3.68/5 (Nivel moderado-alto)
+  - 40.4% reporta nivel "Ni bajo, ni alto"
+- **Q_3**: Nivel de felicidad (escala 1-5)
+  - Media: 4.29/5 (Alto nivel de felicidad)
+  - 51.1% reporta ser "Muy feliz"
 
-#### 📊 Tipos de Datos:
-- **256 variables numéricas** (float64): Escalas de Likert, códigos numéricos
-- **9 variables de texto** (object): Respuestas abiertas, identificadores
+#### 🏷️ Clasificación de Variables por Tipo:
+- **Identificadores**: 1 variable (SbjNum - folio único)
+- **Escalas Likert**: 222 variables (mayoría del cuestionario)
+- **Variables de texto libre**: 5 variables (comentarios, direcciones)
+- **Variables categóricas**: 3 variables (respuestas "Otro")
+- **Fechas y tiempo**: 2 variables (Date, Duration)
+- **Demográficos**: Variables de ingreso, salud, seguridad, etc.
+
+#### 📊 Patrones de Preguntas:
+- **68 grupos** de preguntas principales (Q_1 a Q_96)
+- **Preguntas con múltiples opciones**: 
+  - Q_23: Servicios de salud (9 opciones)
+  - Q_34: Destino de ingresos (14 opciones)
+  - Q_46: Conductas riesgosas al conducir (6 opciones)
+  - Q_67: Formas de participación ciudadana (8 opciones)
+
+#### 🔍 Calidad de los Datos:
+- **190 variables** (71.7%) con datos 100% completos
+- **75 variables** con algunos valores faltantes
+- **55 variables** con menos del 50% de datos (mayormente opciones "Otro")
+- **Sin duplicados** en el identificador principal (SbjNum)
+
+#### 📈 Correlaciones Principales:
+Las variables principales de bienestar muestran correlaciones moderadas:
+- Satisfacción ↔ Felicidad: 0.488
+- Satisfacción ↔ Calidad de vida: 0.426  
+- Calidad de vida ↔ Felicidad: 0.366
+
+#### 🏗️ Estructura Jerárquica:
+- **Pregunta principal** + **Sub-opciones** (Q_X_O1, Q_X_O2, etc.)
+- **Preguntas con especificación** (Q_X_S para "Otro, especificar")
+- **Agrupaciones temáticas**: Salud, ingresos, seguridad, participación ciudadana
+
+#### 📋 Metadatos Completos:
+- **247 variables** con etiquetas de valores definidas
+- **Escalas consistentes** (1-5 o 1-6 con opción "No sabe")
+- **Etiquetas descriptivas** para cada opción de respuesta
+- **Fecha de creación** y **modificación** del archivo
+
+---
+
+## 🗄️ **DISEÑO DE BASE DE DATOS POSTGRESQL**
+
+Basándose en el análisis detallado de los datos, se han identificado varios enfoques para el diseño de la base de datos PostgreSQL:
+
+### 📊 **Análisis de Estructura de Datos**
+
+#### Patrones de Datos Identificados:
+1. **Variables principales** (Q_1, Q_2, Q_3) - Métricas core de bienestar
+2. **Variables demográficas** - Información del perfil del encuestado  
+3. **Escalas Likert múltiples** - Mayoría del cuestionario (222 variables)
+4. **Preguntas con opciones múltiples** - Grupos relacionados (Q_X_O1, Q_X_O2...)
+5. **Respuestas de texto libre** - Comentarios y especificaciones
+6. **Variables de control** - Fechas, duración, identificadores
+
+#### Características para Optimización:
+- **Alta cardinalidad**: SbjNum (identificador único)
+- **Baja cardinalidad**: Variables categóricas (≤20 valores únicos)
+- **Datos faltantes estructurados**: Variables "Otro" con patrones predecibles
+- **Relaciones jerárquicas**: Preguntas principales con sub-preguntas
+
+### 🎯 **Propuestas de Diseño Recomendadas**
+
+#### 1. **DISEÑO HÍBRIDO** (Recomendado para producción)
+- **Variables críticas desnormalizadas** (satisfacción, demográficos)
+- **Variables secundarias normalizadas** (resto de preguntas)
+- **Arrays PostgreSQL** para preguntas múltiples
+- **JSONB** para flexibilidad adicional
+- **Performance optimal** para consultas frecuentes
+
+#### 2. **DISEÑO JSONB** (Recomendado para MVP)
+- **Máxima flexibilidad** de esquema
+- **Desarrollo ágil** con cambios rápidos
+- **Campos calculados** extraídos para búsquedas
+- **Índices GIN** para consultas complejas
+
+#### 3. **DISEÑO NORMALIZADO** (Recomendado para enterprise)
+- **Estructura formal** escalable
+- **Integridad referencial** completa
+- **Vistas materializadas** para performance
+- **Auditoria y compliance** nativos
+
+#### 4. **DISEÑO ANALÍTICO** (Recomendado para BI)
+- **Particionado temporal** para escalabilidad
+- **Star schema** para análisis
+- **Métricas pre-calculadas** para reportes
+- **Compatible con herramientas BI**
+
+### 📊 **Consultas de Búsqueda Optimizadas**
+
+```sql
+-- Búsqueda por bienestar alto
+SELECT * FROM encuestas 
+WHERE categoria_bienestar = 'ALTO' 
+  AND actividad_principal = 1;
+
+-- Búsqueda por múltiples criterios
+SELECT * FROM respuestas_detalle rd
+JOIN respuestas r ON rd.respuesta_id = r.id
+WHERE rd.pregunta_codigo = 'Q_1' 
+  AND rd.valor_numerico BETWEEN 4 AND 5;
+
+-- Búsqueda de texto completo
+SELECT * FROM encuestas_documentos
+WHERE to_tsvector('spanish', comentarios_texto) 
+  @@ plainto_tsquery('spanish', 'satisfecho trabajo');
+
+-- Análisis agregado por demografía
+SELECT 
+    actividad_principal,
+    AVG(indice_bienestar) as bienestar_promedio,
+    COUNT(*) as total_respuestas
+FROM encuestas
+GROUP BY actividad_principal
+ORDER BY bienestar_promedio DESC;
+```
+
+### 🔧 **Archivos de Análisis Disponibles**
+
+- `main.py` - Análisis completo del archivo SAV
+- `analisis_bd.py` - Análisis específico para diseño de BD
+- `analisis_contenido.py` - Análisis detallado de variables y contenido
+- `propuestas_diseno_bd.py` - Propuestas completas de esquemas PostgreSQL
+- `diccionario_completo.json` - Metadata completa exportada (250KB)
 
 ## 🔧 Cómo Leer y Trabajar con el Archivo
 
