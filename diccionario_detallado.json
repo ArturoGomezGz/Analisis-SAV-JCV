@@ -1,0 +1,5759 @@
+{
+  "SbjNum": {
+    "posicion": 1,
+    "nombre": "SbjNum",
+    "etiqueta": "Folio identificador del cuestionario",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F10.0",
+    "valores_unicos": 2418,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 209821744.0,
+      "maximo": 211061711.0
+    }
+  },
+  "Date": {
+    "posicion": 2,
+    "nombre": "Date",
+    "etiqueta": "Fecha de aplicación del cuestionario",
+    "tipo_pandas": "float64",
+    "tipo_spss": "DATETIME28.4",
+    "valores_unicos": 2416,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 13947496635.0,
+      "maximo": 13949589336.0
+    }
+  },
+  "Duration": {
+    "posicion": 3,
+    "nombre": "Duration",
+    "etiqueta": "Duración de aplicación del cuestionario",
+    "tipo_pandas": "object",
+    "tipo_spss": "A50",
+    "valores_unicos": 1223,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "Q_1": {
+    "posicion": 4,
+    "nombre": "Q_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está usted con su vida?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_2": {
+    "posicion": 5,
+    "nombre": "Q_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy baja” y 5 significa \"Muy alta\".  ¿Cómo calificaría su calidad de vida?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy baja",
+      "2.0": "Algo baja",
+      "3.0": "Ni baja, ni alta",
+      "4.0": "Algo alta",
+      "5.0": "Muy alta",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_3": {
+    "posicion": 6,
+    "nombre": "Q_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada feliz” y 5 significa \"Muy feliz\".  En general, ¿qué tan feliz es usted?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada feliz",
+      "2.0": "Poco feliz",
+      "3.0": "Ni feliz, ni infeliz",
+      "4.0": "Algo feliz",
+      "5.0": "Muy feliz",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_4": {
+    "posicion": 7,
+    "nombre": "Q_4",
+    "etiqueta": "¿Cuál es su actividad diaria principal?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Trabajo",
+      "2.0": "Estudios",
+      "3.0": "Hogar",
+      "4.0": "Otra actividad, ¿cuál?",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_4_S": {
+    "posicion": 8,
+    "nombre": "Q_4_S",
+    "etiqueta": "¿Cuál es su actividad diaria principal? [Otro (especificar)]",
+    "tipo_pandas": "object",
+    "tipo_spss": "A120",
+    "valores_unicos": 10,
+    "valores_perdidos": 2330,
+    "porcentaje_perdidos": 96.36,
+    "etiquetas_valores": {
+      "": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "Q_5": {
+    "posicion": 9,
+    "nombre": "Q_5",
+    "etiqueta": "¿Qué tan satisfecha(o) está con su actividad diaria principal (trabajo, estudios, otra)?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_6": {
+    "posicion": 10,
+    "nombre": "Q_6",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con su vida afectiva o emocional?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_7": {
+    "posicion": 11,
+    "nombre": "Q_7",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con su vida familiar?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_8": {
+    "posicion": 12,
+    "nombre": "Q_8",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con su pareja?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No aplica (no tiene pareja)",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_9": {
+    "posicion": 13,
+    "nombre": "Q_9",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus vecinos?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_10": {
+    "posicion": 14,
+    "nombre": "Q_10",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus amigos?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_11": {
+    "posicion": 15,
+    "nombre": "Q_11",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus compañeros de trabajo o escuela?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No aplica (no trabaja, no estudia)",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_12_1": {
+    "posicion": 16,
+    "nombre": "T_Q_12_1",
+    "etiqueta": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Tratan de estar juntos en algún momento del día (para desayunar, comer, cenar o ver televisión)?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica [vive sola(o)]",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_12_2": {
+    "posicion": 17,
+    "nombre": "T_Q_12_2",
+    "etiqueta": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se reparten o dividen las tareas de la casa (limpieza, pagos, arreglo de la casa)?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica [vive sola(o)]",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_12_3": {
+    "posicion": 18,
+    "nombre": "T_Q_12_3",
+    "etiqueta": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se felicitan cuando hacen bien las cosas?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica [vive sola(o)]",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_12_4": {
+    "posicion": 19,
+    "nombre": "T_Q_12_4",
+    "etiqueta": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se gritan e insultan cuando discuten?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica [vive sola(o)]",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_12_5": {
+    "posicion": 20,
+    "nombre": "T_Q_12_5",
+    "etiqueta": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se han peleado tan fuerte que han llegado a los golpes?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica [vive sola(o)]",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_13_1": {
+    "posicion": 21,
+    "nombre": "T_Q_13_1",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Hacer de comer)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_13_2": {
+    "posicion": 22,
+    "nombre": "T_Q_13_2",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Hacer el aseo)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_13_3": {
+    "posicion": 23,
+    "nombre": "T_Q_13_3",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Cuidar y educar a los niños)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_13_4": {
+    "posicion": 24,
+    "nombre": "T_Q_13_4",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Proveer el dinero)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_13_5": {
+    "posicion": 25,
+    "nombre": "T_Q_13_5",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Administrar el dinero)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_13_6": {
+    "posicion": 26,
+    "nombre": "T_Q_13_6",
+    "etiqueta": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Cuidar a enfermos y a adultos mayores)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Un hombre",
+      "2.0": "Una mujer",
+      "3.0": "Los dos por igual (NO LEER)",
+      "4.0": "No aplica (NO LEER)",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_14": {
+    "posicion": 27,
+    "nombre": "Q_14",
+    "etiqueta": "Ahora vamos a hablar sobre algunos aspectos de su situación económica. En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\"  ¿Qué tan satisfecha(o) se siente con su situación económica actual?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_15": {
+    "posicion": 28,
+    "nombre": "Q_15",
+    "etiqueta": "Comparada con la posición social que tuvieron sus padres, ¿cómo diría que es su posición social actual? (LEA OPCIONES)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Más baja que la de sus padres",
+      "2.0": "Igual que la de sus padres\t",
+      "3.0": "Más alta que la de sus padres",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "Q_16": {
+    "posicion": 29,
+    "nombre": "Q_16",
+    "etiqueta": "Considerando todas las fuentes de ingreso del hogar, ¿aproximadamente cuál es el porcentaje que usted aporta?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 35,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe/No contestó"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 100.0
+    }
+  },
+  "Q_17": {
+    "posicion": 30,
+    "nombre": "Q_17",
+    "etiqueta": "Con el total del ingreso familiar, diría usted que…(LEA OPCIONES Y MARQUE UNA RESPUESTA)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Les alcanza bien y pueden ahorrar",
+      "2.0": "No les alcanza y tienen dificultades",
+      "3.0": "Les alcanza justo, sin grandes dificultades",
+      "4.0": "No les alcanza y tienen grandes dificultades",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_18": {
+    "posicion": 31,
+    "nombre": "Q_18",
+    "etiqueta": "En los últimos 3 meses, por falta de dinero u otros recursos, ¿alguna vez usted se preocupó de que los alimentos se acabaran en su hogar?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_19": {
+    "posicion": 32,
+    "nombre": "Q_19",
+    "etiqueta": "En comparación con el año pasado, diría usted que su situación económica personal...",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Ha mejorado",
+      "2.0": "Ha empeorado",
+      "3.0": "Sigue igual",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "Q_20": {
+    "posicion": 33,
+    "nombre": "Q_20",
+    "etiqueta": "Actualmente, ¿usted tiene un trabajo remunerado?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_21": {
+    "posicion": 34,
+    "nombre": "Q_21",
+    "etiqueta": "¿Es usted la persona que aporta la mayor parte del ingreso en este hogar?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_22": {
+    "posicion": 35,
+    "nombre": "Q_22",
+    "etiqueta": "Ahora le voy a preguntar sobre su salud. Por favor dígame, en una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿cómo se siente con su salud?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_23_O1": {
+    "posicion": 36,
+    "nombre": "Q_23_O1",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 9.0
+    }
+  },
+  "Q_23_O2": {
+    "posicion": 37,
+    "nombre": "Q_23_O2",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2317,
+    "porcentaje_perdidos": 95.82,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 2.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_23_O3": {
+    "posicion": 38,
+    "nombre": "Q_23_O3",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 2407,
+    "porcentaje_perdidos": 99.55,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 3.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_23_O4": {
+    "posicion": 39,
+    "nombre": "Q_23_O4",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 1,
+    "valores_perdidos": 2417,
+    "porcentaje_perdidos": 99.96,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 5.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_23_O5": {
+    "posicion": 40,
+    "nombre": "Q_23_O5",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 1,
+    "valores_perdidos": 2417,
+    "porcentaje_perdidos": 99.96,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 7.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_23_O6": {
+    "posicion": 41,
+    "nombre": "Q_23_O6",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_23_O7": {
+    "posicion": 42,
+    "nombre": "Q_23_O7",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_23_O8": {
+    "posicion": 43,
+    "nombre": "Q_23_O8",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_23_O9": {
+    "posicion": 44,
+    "nombre": "Q_23_O9",
+    "etiqueta": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "IMSS",
+      "2.0": "ISSSTE",
+      "3.0": "Militar",
+      "4.0": "PEMEX",
+      "5.0": "Servicios médicos privados",
+      "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "7.0": "Centros de salud municipales",
+      "8.0": "Ninguno de las anteriores",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_24": {
+    "posicion": 45,
+    "nombre": "Q_24",
+    "etiqueta": "¿Qué servicio de salud utiliza con mayor frecuencia?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 8,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "IMSS/ ISSSTE/ MILITAR/ PEMEX",
+      "2.0": "Consulta con médico privado",
+      "3.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+      "4.0": "Médicos de farmacia\t",
+      "5.0": "Centros de Salud Municipales",
+      "6.0": "Otro servicio, ¿cuál?",
+      "7.0": "No utilizo ninguno (NO LEER)",
+      "8.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 8.0
+    }
+  },
+  "Q_24_S": {
+    "posicion": 46,
+    "nombre": "Q_24_S",
+    "etiqueta": "¿Qué servicio de salud utiliza con mayor frecuencia? [Otro (especificar)]",
+    "tipo_pandas": "object",
+    "tipo_spss": "A120",
+    "valores_unicos": 6,
+    "valores_perdidos": 2393,
+    "porcentaje_perdidos": 98.97,
+    "etiquetas_valores": {
+      "": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "T_Q_25_1": {
+    "posicion": 47,
+    "nombre": "T_Q_25_1",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Calidad del servicio)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_25_2": {
+    "posicion": 48,
+    "nombre": "T_Q_25_2",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Instalaciones)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_25_3": {
+    "posicion": 49,
+    "nombre": "T_Q_25_3",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Médicos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_25_4": {
+    "posicion": 50,
+    "nombre": "T_Q_25_4",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Tiempo que tarda en ser atendido)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_25_5": {
+    "posicion": 51,
+    "nombre": "T_Q_25_5",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Disponibilidad de medicinas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_25_6": {
+    "posicion": 52,
+    "nombre": "T_Q_25_6",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Atención recibida)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 1060,
+    "porcentaje_perdidos": 43.84,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_26_1": {
+    "posicion": 53,
+    "nombre": "T_Q_26_1",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Calidad del servi",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_26_2": {
+    "posicion": 54,
+    "nombre": "T_Q_26_2",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Instalaciones)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_26_3": {
+    "posicion": 55,
+    "nombre": "T_Q_26_3",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Médicos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_26_4": {
+    "posicion": 56,
+    "nombre": "T_Q_26_4",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Tiempo que tarda",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_26_5": {
+    "posicion": 57,
+    "nombre": "T_Q_26_5",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Disponibilidad de",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_26_6": {
+    "posicion": 58,
+    "nombre": "T_Q_26_6",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Atención recibid",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2357,
+    "porcentaje_perdidos": 97.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_27_1": {
+    "posicion": 59,
+    "nombre": "T_Q_27_1",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Calidad del servicio)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_27_2": {
+    "posicion": 60,
+    "nombre": "T_Q_27_2",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Instalaciones)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_27_3": {
+    "posicion": 61,
+    "nombre": "T_Q_27_3",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Médicos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_27_4": {
+    "posicion": 62,
+    "nombre": "T_Q_27_4",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Tiempo que tarda en ser atendido)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_27_5": {
+    "posicion": 63,
+    "nombre": "T_Q_27_5",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Disponibilidad de medicinas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_27_6": {
+    "posicion": 64,
+    "nombre": "T_Q_27_6",
+    "etiqueta": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Atención recibida)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2245,
+    "porcentaje_perdidos": 92.85,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni malo, ni bueno",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No lo ha utilizado",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_28_1": {
+    "posicion": 65,
+    "nombre": "T_Q_28_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente contenta/o)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_28_2": {
+    "posicion": 66,
+    "nombre": "T_Q_28_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente tranquila/o)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_28_3": {
+    "posicion": 67,
+    "nombre": "T_Q_28_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente angustiada/o o asustada/o)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_28_4": {
+    "posicion": 68,
+    "nombre": "T_Q_28_4",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente triste)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_28_5": {
+    "posicion": 69,
+    "nombre": "T_Q_28_5",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente enojada/o)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_28_6": {
+    "posicion": 70,
+    "nombre": "T_Q_28_6",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Enfrenta problemas para dormir)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_28_7": {
+    "posicion": 71,
+    "nombre": "T_Q_28_7",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Le cuesta trabajo concentrarse en lo que hace)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_28_8": {
+    "posicion": 72,
+    "nombre": "T_Q_28_8",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se le olvidan las cosas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_28_9": {
+    "posicion": 73,
+    "nombre": "T_Q_28_9",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Enfrenta problemas para relacionarse con las personas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_29_1": {
+    "posicion": 74,
+    "nombre": "T_Q_29_1",
+    "etiqueta": "De quienes viven en este hogar, alguna de las personas tiene problemas de: (Alcoholismo)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_29_2": {
+    "posicion": 75,
+    "nombre": "T_Q_29_2",
+    "etiqueta": "De quienes viven en este hogar, alguna de las personas tiene problemas de: (Drogadicción)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_1": {
+    "posicion": 76,
+    "nombre": "T_Q_30_1",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Diabetes )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_2": {
+    "posicion": 77,
+    "nombre": "T_Q_30_2",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Hipertensión)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_3": {
+    "posicion": 78,
+    "nombre": "T_Q_30_3",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Obesidad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_4": {
+    "posicion": 79,
+    "nombre": "T_Q_30_4",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad oncológica (cáncer))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_5": {
+    "posicion": 80,
+    "nombre": "T_Q_30_5",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad cardiaca)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_30_6": {
+    "posicion": 81,
+    "nombre": "T_Q_30_6",
+    "etiqueta": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad pulmonar )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_31": {
+    "posicion": 82,
+    "nombre": "Q_31",
+    "etiqueta": "¿Usted o alguna de las personas con las que vive en el hogar tiene algún tipo de discapacidad?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_32": {
+    "posicion": 83,
+    "nombre": "Q_32",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la educación escolar que tiene?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_33": {
+    "posicion": 84,
+    "nombre": "Q_33",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está con el uso del tiempo libre que tiene?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": " Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_34_O1": {
+    "posicion": 85,
+    "nombre": "Q_34_O1",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 13,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 14.0
+    }
+  },
+  "Q_34_O2": {
+    "posicion": 86,
+    "nombre": "Q_34_O2",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 12,
+    "valores_perdidos": 1098,
+    "porcentaje_perdidos": 45.41,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 2.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O3": {
+    "posicion": 87,
+    "nombre": "Q_34_O3",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 11,
+    "valores_perdidos": 1702,
+    "porcentaje_perdidos": 70.39,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 3.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O4": {
+    "posicion": 88,
+    "nombre": "Q_34_O4",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 10,
+    "valores_perdidos": 2002,
+    "porcentaje_perdidos": 82.8,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 4.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O5": {
+    "posicion": 89,
+    "nombre": "Q_34_O5",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 2151,
+    "porcentaje_perdidos": 88.96,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 5.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O6": {
+    "posicion": 90,
+    "nombre": "Q_34_O6",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 8,
+    "valores_perdidos": 2247,
+    "porcentaje_perdidos": 92.93,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 6.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O7": {
+    "posicion": 91,
+    "nombre": "Q_34_O7",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 2316,
+    "porcentaje_perdidos": 95.78,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 7.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O8": {
+    "posicion": 92,
+    "nombre": "Q_34_O8",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2362,
+    "porcentaje_perdidos": 97.68,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 8.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O9": {
+    "posicion": 93,
+    "nombre": "Q_34_O9",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 2385,
+    "porcentaje_perdidos": 98.64,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 9.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O10": {
+    "posicion": 94,
+    "nombre": "Q_34_O10",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 2396,
+    "porcentaje_perdidos": 99.09,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 10.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O11": {
+    "posicion": 95,
+    "nombre": "Q_34_O11",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 2406,
+    "porcentaje_perdidos": 99.5,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 11.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O12": {
+    "posicion": 96,
+    "nombre": "Q_34_O12",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 2412,
+    "porcentaje_perdidos": 99.75,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 12.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O13": {
+    "posicion": 97,
+    "nombre": "Q_34_O13",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 1,
+    "valores_perdidos": 2414,
+    "porcentaje_perdidos": 99.83,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 13.0,
+      "maximo": 13.0
+    }
+  },
+  "Q_34_O14": {
+    "posicion": 98,
+    "nombre": "Q_34_O14",
+    "etiqueta": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "A descansar",
+      "2.0": "A reunirme con mis amigos",
+      "3.0": "A reunirme con mis familiares",
+      "4.0": "A hacer un servicio comunitario",
+      "5.0": "Ir al cine",
+      "6.0": "Leer libros",
+      "7.0": "Practicar una actividad física o un deporte",
+      "8.0": "Ver televisión",
+      "9.0": "Pasear en una plaza comercial",
+      "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+      "11.0": "Ir a un concierto o un espectáculo de música",
+      "12.0": "Asistir a un evento deportivo",
+      "13.0": "Asistir a actividades culturales de manera virtual",
+      "14.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_35": {
+    "posicion": 99,
+    "nombre": "Q_35",
+    "etiqueta": "Ahora le voy a preguntar sobre su vivienda. En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o) y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está con la casa en la que vive?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_36_1": {
+    "posicion": 100,
+    "nombre": "T_Q_36_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio del agua)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_36_2": {
+    "posicion": 101,
+    "nombre": "T_Q_36_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El mantenimiento del sistema de alca",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_36_3": {
+    "posicion": 102,
+    "nombre": "T_Q_36_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio de recolección de basur",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_36_4": {
+    "posicion": 103,
+    "nombre": "T_Q_36_4",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio de alumbrado público)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_36_5": {
+    "posicion": 104,
+    "nombre": "T_Q_36_5",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (La disponibilidad de áreas verdes y",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_36_6": {
+    "posicion": 105,
+    "nombre": "T_Q_36_6",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (Las calles y la pavimentación)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_1": {
+    "posicion": 106,
+    "nombre": "T_Q_37_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Parques)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_2": {
+    "posicion": 107,
+    "nombre": "T_Q_37_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Mercado)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_3": {
+    "posicion": 108,
+    "nombre": "T_Q_37_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Unidades deportivas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_4": {
+    "posicion": 109,
+    "nombre": "T_Q_37_4",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Ciclovías)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_5": {
+    "posicion": 110,
+    "nombre": "T_Q_37_5",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Banquetas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_6": {
+    "posicion": 111,
+    "nombre": "T_Q_37_6",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Paraderos de transporte)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_37_7": {
+    "posicion": 112,
+    "nombre": "T_Q_37_7",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Espacios para personas con discapacida",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "0.0": "No tiene",
+      "1.0": "Muy malo",
+      "2.0": "Malo",
+      "3.0": "Ni bueno, ni malo",
+      "4.0": "Bueno",
+      "5.0": "Muy bueno",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_38": {
+    "posicion": 113,
+    "nombre": "Q_38",
+    "etiqueta": "¿Qué medio de transporte usa usted principalmente para desplazarse a su trabajo, oficina, escuela o actividades diarias? LEER OPCIONES.",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 11,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Camión / Macrobús\t\t\t\t",
+      "2.0": "Taxi / Uber\t\t   \t\t\t",
+      "3.0": "Vehículo particular\t\t\t\t",
+      "4.0": "Motocicleta\t\t\t",
+      "5.0": "Bicicleta\t\t",
+      "6.0": "Tren Ligero",
+      "7.0": "Caminando",
+      "8.0": "Mototaxi",
+      "9.0": "Scooter/patín eléctrico",
+      "10.0": "No aplica (persona sin movilidad, por enfermedad o discapacidad [NO LEER])",
+      "11.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 11.0
+    }
+  },
+  "T_Q_39_1": {
+    "posicion": 114,
+    "nombre": "T_Q_39_1",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Espera menos de 15 minutos entre una unidad y otra?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_39_2": {
+    "posicion": 115,
+    "nombre": "T_Q_39_2",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Regularmente va usted “apretado”? )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_39_3": {
+    "posicion": 116,
+    "nombre": "T_Q_39_3",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Las unidades se encuentran en buen estado y limpias?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_39_4": {
+    "posicion": 117,
+    "nombre": "T_Q_39_4",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Los choferes o conductores respetan los señalamientos de tránsito?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_39_5": {
+    "posicion": 118,
+    "nombre": "T_Q_39_5",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿El chofer o conductor lo trata a usted con respeto y amabilidad?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_39_6": {
+    "posicion": 119,
+    "nombre": "T_Q_39_6",
+    "etiqueta": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Se siente seguro durante su traslado? )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "Q_40": {
+    "posicion": 120,
+    "nombre": "Q_40",
+    "etiqueta": "En un día normal, ¿cuánto tiempo dedica a transportarse?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 58,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó",
+      "-1.0": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 480.0
+    }
+  },
+  "Q_40_C": {
+    "posicion": 121,
+    "nombre": "Q_40_C",
+    "etiqueta": "Rangos de tiempo que dedica a transportarse diariamente",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 10,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó",
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "No me desplazo",
+      "2.0": "Hasta 15 minutos",
+      "3.0": "De 16 a 30 minutos",
+      "4.0": "De 31 a 45 minutos",
+      "5.0": "De 46 a 60 minutos",
+      "6.0": "De 61 a 90 minutos",
+      "7.0": "De 91 a 120 minutos",
+      "8.0": "Más de 120 minutos"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 8.0
+    }
+  },
+  "Q_41": {
+    "posicion": 122,
+    "nombre": "Q_41",
+    "etiqueta": "¿Es usted beneficiario del apoyo al transporte (adulto mayor, estudiante, mujer, persona con discapacidad)?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_42": {
+    "posicion": 123,
+    "nombre": "Q_42",
+    "etiqueta": "¿Cuánto gasta en el transporte público al día?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 35,
+    "valores_perdidos": 83,
+    "porcentaje_perdidos": 3.43,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó",
+      "-1.0": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 160.0
+    }
+  },
+  "Q_42_C": {
+    "posicion": 124,
+    "nombre": "Q_42_C",
+    "etiqueta": "Rangos de gasto diario en el transporte público",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó",
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Nada",
+      "2.0": "Menos de 20 pesos",
+      "3.0": "Entre 20 y 39 pesos",
+      "4.0": "Entre 40 y 79 pesos",
+      "5.0": "80 pesos o más"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_43_1": {
+    "posicion": 125,
+    "nombre": "T_Q_43_1",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto al peatón y al ciclista )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_2": {
+    "posicion": 126,
+    "nombre": "T_Q_43_2",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El estado actual de las calles (incluido el balizamiento) )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_3": {
+    "posicion": 127,
+    "nombre": "T_Q_43_3",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (La señalización vial)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_4": {
+    "posicion": 128,
+    "nombre": "T_Q_43_4",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El desempeño de los agentes viales)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_5": {
+    "posicion": 129,
+    "nombre": "T_Q_43_5",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (La coordinación y funcionalidad de los semáforos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_6": {
+    "posicion": 130,
+    "nombre": "T_Q_43_6",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto de motociclistas a las normas viales)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_43_7": {
+    "posicion": 131,
+    "nombre": "T_Q_43_7",
+    "etiqueta": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto de ciclistas a las normas viales )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+      "4.0": "Algo satisfecha(o)",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_44": {
+    "posicion": 132,
+    "nombre": "Q_44",
+    "etiqueta": "¿Usted, con qué frecuencia maneja?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Diariamente\t",
+      "2.0": "Varias veces a la semana\t",
+      "3.0": "Al menos una vez a la semana\t",
+      "4.0": "Rara vez\t",
+      "5.0": "Nunca",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_45": {
+    "posicion": 133,
+    "nombre": "Q_45",
+    "etiqueta": "¿Ha sido infraccionado por exceso de velocidad en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 1316,
+    "porcentaje_perdidos": 54.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_46_O1": {
+    "posicion": 134,
+    "nombre": "Q_46_O1",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 1316,
+    "porcentaje_perdidos": 54.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_46_O2": {
+    "posicion": 135,
+    "nombre": "Q_46_O2",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 1686,
+    "porcentaje_perdidos": 69.73,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 2.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_46_O3": {
+    "posicion": 136,
+    "nombre": "Q_46_O3",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 1902,
+    "porcentaje_perdidos": 78.66,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 3.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_46_O4": {
+    "posicion": 137,
+    "nombre": "Q_46_O4",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 1999,
+    "porcentaje_perdidos": 82.67,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 4.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_46_O5": {
+    "posicion": 138,
+    "nombre": "Q_46_O5",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 1,
+    "valores_perdidos": 2092,
+    "porcentaje_perdidos": 86.52,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 5.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_46_O6": {
+    "posicion": 139,
+    "nombre": "Q_46_O6",
+    "etiqueta": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Exceso de los límites de velocidad\t",
+      "2.0": "Manejar en estado de ebriedad",
+      "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+      "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+      "5.0": "Falta de uso de cinturón de seguridad",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_47": {
+    "posicion": 140,
+    "nombre": "Q_47",
+    "etiqueta": "¿En cuántos accidentes de tránsito ha estado involucrado durante los últimos cinco años?  Por ejemplo: atropellamientos, choques graves, muerte o pérdida de algún familiar o conocido.",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 14,
+    "valores_perdidos": 1316,
+    "porcentaje_perdidos": 54.43,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó",
+      "-1.0": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 20.0
+    }
+  },
+  "Q_48": {
+    "posicion": 141,
+    "nombre": "Q_48",
+    "etiqueta": "Con qué frecuencia usa el cinturón de seguridad mientras maneja?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 1316,
+    "porcentaje_perdidos": 54.43,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Nunca",
+      "2.0": "Pocas veces",
+      "3.0": "A veces sí y a veces no",
+      "4.0": "La mayoría de las veces",
+      "5.0": "Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_49": {
+    "posicion": 142,
+    "nombre": "Q_49",
+    "etiqueta": "Ahora le voy a preguntar algunos aspectos de la seguridad. ¿Considera usted que vivir en esta CIUDAD es nada seguro, poco seguro, ni seguro ni inseguro, algo seguro, o muy seguro? (INSISTIR)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada seguro\t",
+      "2.0": "Poco seguro\t",
+      "3.0": "Ni seguro, ni inseguro\t",
+      "4.0": "Algo seguro\t",
+      "5.0": "Muy seguro",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_50": {
+    "posicion": 143,
+    "nombre": "Q_50",
+    "etiqueta": "¿Considera usted que vivir en esta COLONIA es nada seguro, poco seguro, ni seguro, ni inseguro, algo seguro o muy seguro? (INSISTIR)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada seguro\t",
+      "2.0": "Poco seguro\t",
+      "3.0": "Ni seguro, ni inseguro\t",
+      "4.0": "Algo seguro",
+      "5.0": "Muy seguro",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_51": {
+    "posicion": 144,
+    "nombre": "Q_51",
+    "etiqueta": "¿Fue usted víctima de algún delito en los últimos doce meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí, de un delito\t",
+      "2.0": "Sí, de más de un delito\t\t",
+      "3.0": "No",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "Q_52": {
+    "posicion": 145,
+    "nombre": "Q_52",
+    "etiqueta": "¿De qué tipo de delito fue víctima? LEER OPCIONES (Si fue víctima de más de un delito, anote el de mayor impacto)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 2078,
+    "porcentaje_perdidos": 85.94,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Robo\t",
+      "2.0": "Delito sexual",
+      "3.0": "Lesiones",
+      "4.0": "Fraude",
+      "5.0": "Secuestro\t",
+      "6.0": "Extorsión telefónica",
+      "7.0": "Intento de homicidio\t",
+      "8.0": "Otro delito",
+      "9.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 9.0
+    }
+  },
+  "Q_53": {
+    "posicion": 146,
+    "nombre": "Q_53",
+    "etiqueta": "¿Lo denunció a las autoridades?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 2078,
+    "porcentaje_perdidos": 85.94,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 2.0
+    }
+  },
+  "Q_54": {
+    "posicion": 147,
+    "nombre": "Q_54",
+    "etiqueta": "¿Por qué sí? (Seleccionar únicamente la razón principal)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 2283,
+    "porcentaje_perdidos": 94.42,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Por el seguro",
+      "2.0": "Para recuperar sus cosas",
+      "3.0": "Para que la persona delincuente reciba el castigo que merece",
+      "4.0": "Para obtener la reparación del daño",
+      "5.0": "Para deslindar responsabilidades",
+      "6.0": "Otra razón",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_55": {
+    "posicion": 148,
+    "nombre": "Q_55",
+    "etiqueta": "¿Por qué no? (Seleccionar únicamente la razón principal)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 11,
+    "valores_perdidos": 2213,
+    "porcentaje_perdidos": 91.52,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Delito de poca importancia",
+      "2.0": "Desconfianza en la autoridad",
+      "3.0": "No sirve para nada / Pérdida de tiempo",
+      "4.0": "No sabía en donde denunciar",
+      "5.0": "No tenía pruebas",
+      "6.0": "Por actitud negativa de la autoridad",
+      "7.0": "Por miedo al agresor(es) o que la/lo extorsionen",
+      "8.0": "Trámites largos y difíciles",
+      "9.0": "Ubicación de la Fiscalía",
+      "10.0": "Otra razón",
+      "11.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 11.0
+    }
+  },
+  "Q_56": {
+    "posicion": 149,
+    "nombre": "Q_56",
+    "etiqueta": "En caso de ser víctima de un delito, ¿haría justicia por su propia mano?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_57": {
+    "posicion": 150,
+    "nombre": "Q_57",
+    "etiqueta": "¿Tiene algún familiar que se encuentre desaparecido?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_58_1": {
+    "posicion": 151,
+    "nombre": "T_Q_58_1",
+    "etiqueta": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) en la calle)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Físicamente",
+      "2.0": "Verbalmente",
+      "3.0": "Física y verbalmente",
+      "4.0": "No he sido agredida(o)",
+      "5.0": "No sabe/No contestó (NO LEER)",
+      "6.0": "No aplica (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_58_2": {
+    "posicion": 152,
+    "nombre": "T_Q_58_2",
+    "etiqueta": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) por mi pareja)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Físicamente",
+      "2.0": "Verbalmente",
+      "3.0": "Física y verbalmente",
+      "4.0": "No he sido agredida(o)",
+      "5.0": "No sabe/No contestó (NO LEER)",
+      "6.0": "No aplica (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_58_3": {
+    "posicion": 153,
+    "nombre": "T_Q_58_3",
+    "etiqueta": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) por mi vecino(a))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Físicamente",
+      "2.0": "Verbalmente",
+      "3.0": "Física y verbalmente",
+      "4.0": "No he sido agredida(o)",
+      "5.0": "No sabe/No contestó (NO LEER)",
+      "6.0": "No aplica (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_58_4": {
+    "posicion": 154,
+    "nombre": "T_Q_58_4",
+    "etiqueta": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) en mi trabajo o escuela)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Físicamente",
+      "2.0": "Verbalmente",
+      "3.0": "Física y verbalmente",
+      "4.0": "No he sido agredida(o)",
+      "5.0": "No sabe/No contestó (NO LEER)",
+      "6.0": "No aplica (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_59_1": {
+    "posicion": 155,
+    "nombre": "T_Q_59_1",
+    "etiqueta": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En la calle)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no estudia, no trabaja)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_59_2": {
+    "posicion": 156,
+    "nombre": "T_Q_59_2",
+    "etiqueta": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En mi escuela)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no estudia, no trabaja)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_59_3": {
+    "posicion": 157,
+    "nombre": "T_Q_59_3",
+    "etiqueta": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En mi trabajo)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No aplica (no estudia, no trabaja)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_60_1": {
+    "posicion": 158,
+    "nombre": "T_Q_60_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La calidad del aire)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_60_2": {
+    "posicion": 159,
+    "nombre": "T_Q_60_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La calidad del agua de la llave)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_60_3": {
+    "posicion": 160,
+    "nombre": "T_Q_60_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (El nivel de ruido de la ciudad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_60_4": {
+    "posicion": 161,
+    "nombre": "T_Q_60_4",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La cantidad de árboles en la ciudad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_60_5": {
+    "posicion": 162,
+    "nombre": "T_Q_60_5",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La limpieza de las calles)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_61_1": {
+    "posicion": 163,
+    "nombre": "T_Q_61_1",
+    "etiqueta": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Junta vecinal o asociación de colonos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_61_2": {
+    "posicion": 164,
+    "nombre": "T_Q_61_2",
+    "etiqueta": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Organización educativa como asociación de padres de familia o de exalumnos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_61_3": {
+    "posicion": 165,
+    "nombre": "T_Q_61_3",
+    "etiqueta": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Partido político/ Organización política)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_61_4": {
+    "posicion": 166,
+    "nombre": "T_Q_61_4",
+    "etiqueta": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Iglesia, parroquia o grupo religioso)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_61_5": {
+    "posicion": 167,
+    "nombre": "T_Q_61_5",
+    "etiqueta": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Asociación de asistencia social u organismos no gubernamentales)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_62": {
+    "posicion": 168,
+    "nombre": "Q_62",
+    "etiqueta": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o) y 5 significa \"Muy satisfecha(o)\",  ¿cuál es su nivel de satisfacción con la igualdad que existe en la ciudad? (TARJETA 1)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada satisfecha(o)\t",
+      "2.0": "Poco satisfecha(o)\t",
+      "3.0": "Ni satisfecha(o), ni insatisfecha(o)\t",
+      "4.0": "Algo satisfecha(o)\t",
+      "5.0": "Muy satisfecha(o)",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_63_1": {
+    "posicion": 169,
+    "nombre": "T_Q_63_1",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su apariencia física (Tatuajes, piercings, vestimenta))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_2": {
+    "posicion": 170,
+    "nombre": "T_Q_63_2",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su género)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_3": {
+    "posicion": 171,
+    "nombre": "T_Q_63_3",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por nivel económico o social)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_4": {
+    "posicion": 172,
+    "nombre": "T_Q_63_4",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por sus creencias y valores)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_5": {
+    "posicion": 173,
+    "nombre": "T_Q_63_5",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por sus posiciones políticas)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_6": {
+    "posicion": 174,
+    "nombre": "T_Q_63_6",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su preferencia sexual)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_7": {
+    "posicion": 175,
+    "nombre": "T_Q_63_7",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su estado civil)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_8": {
+    "posicion": 176,
+    "nombre": "T_Q_63_8",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su edad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_9": {
+    "posicion": 177,
+    "nombre": "T_Q_63_9",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por alguna discapacidad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_10": {
+    "posicion": 178,
+    "nombre": "T_Q_63_10",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su origen étnico)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_63_11": {
+    "posicion": 179,
+    "nombre": "T_Q_63_11",
+    "etiqueta": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su color de piel)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_64_1": {
+    "posicion": 180,
+    "nombre": "T_Q_64_1",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Cuánto le interesan los asuntos públicos y la política?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada/ nunca\t",
+      "2.0": "Poco\t",
+      "3.0": "A veces sí, a veces no",
+      "4.0": "Algo\t",
+      "5.0": "Mucho/ Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_64_2": {
+    "posicion": 181,
+    "nombre": "T_Q_64_2",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Qué tan seguido lee el periódico, escucha o ve noticias?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada/ nunca\t",
+      "2.0": "Poco\t",
+      "3.0": "A veces sí, a veces no",
+      "4.0": "Algo\t",
+      "5.0": "Mucho/ Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_64_3": {
+    "posicion": 182,
+    "nombre": "T_Q_64_3",
+    "etiqueta": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Qué tan seguido habla de asuntos públicos?)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada/ nunca\t",
+      "2.0": "Poco\t",
+      "3.0": "A veces sí, a veces no",
+      "4.0": "Algo\t",
+      "5.0": "Mucho/ Siempre",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_65_1": {
+    "posicion": 183,
+    "nombre": "T_Q_65_1",
+    "etiqueta": "¿Podría decirme cuánta confianza tiene en...? (Sus vecinos )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Ninguna",
+      "2.0": "Mucha",
+      "3.0": "No aplica (ni trabaja, ni estudia)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_65_2": {
+    "posicion": 184,
+    "nombre": "T_Q_65_2",
+    "etiqueta": "¿Podría decirme cuánta confianza tiene en...? (Personas con las que trabaja y/o estudia )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Ninguna",
+      "2.0": "Mucha",
+      "3.0": "No aplica (ni trabaja, ni estudia)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_65_3": {
+    "posicion": 185,
+    "nombre": "T_Q_65_3",
+    "etiqueta": "¿Podría decirme cuánta confianza tiene en...? (Personas con las que usted se encuentra en la calle)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Ninguna",
+      "2.0": "Mucha",
+      "3.0": "No aplica (ni trabaja, ni estudia)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_65_4": {
+    "posicion": 186,
+    "nombre": "T_Q_65_4",
+    "etiqueta": "¿Podría decirme cuánta confianza tiene en...? (Sus familiares )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Ninguna",
+      "2.0": "Mucha",
+      "3.0": "No aplica (ni trabaja, ni estudia)",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "T_Q_66_1": {
+    "posicion": 187,
+    "nombre": "T_Q_66_1",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Votar )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_2": {
+    "posicion": 188,
+    "nombre": "T_Q_66_2",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Firmar peticiones)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_3": {
+    "posicion": 189,
+    "nombre": "T_Q_66_3",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Protestar o manifestarse )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_4": {
+    "posicion": 190,
+    "nombre": "T_Q_66_4",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Compartir información en redes sociales )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_5": {
+    "posicion": 191,
+    "nombre": "T_Q_66_5",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar con un partido político/ organización política)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_6": {
+    "posicion": 192,
+    "nombre": "T_Q_66_6",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar en una organización comunitaria)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_66_7": {
+    "posicion": 193,
+    "nombre": "T_Q_66_7",
+    "etiqueta": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar en actividades de colectivos ciudadanos )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_67_O1": {
+    "posicion": 194,
+    "nombre": "Q_67_O1",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 8,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 8.0
+    }
+  },
+  "Q_67_O2": {
+    "posicion": 195,
+    "nombre": "Q_67_O2",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 1771,
+    "porcentaje_perdidos": 73.24,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 2.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_67_O3": {
+    "posicion": 196,
+    "nombre": "Q_67_O3",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 2159,
+    "porcentaje_perdidos": 89.29,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 3.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_67_O4": {
+    "posicion": 197,
+    "nombre": "Q_67_O4",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 2307,
+    "porcentaje_perdidos": 95.41,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 4.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_67_O5": {
+    "posicion": 198,
+    "nombre": "Q_67_O5",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 2368,
+    "porcentaje_perdidos": 97.93,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 5.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_67_O6": {
+    "posicion": 199,
+    "nombre": "Q_67_O6",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 1,
+    "valores_perdidos": 2400,
+    "porcentaje_perdidos": 99.26,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": 6.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_67_O7": {
+    "posicion": 200,
+    "nombre": "Q_67_O7",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "Q_67_O8": {
+    "posicion": 201,
+    "nombre": "Q_67_O8",
+    "etiqueta": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Votar",
+      "2.0": "Firmar peticiones",
+      "3.0": "Protestar o manifestarse",
+      "4.0": "Compartir información en redes sociales",
+      "5.0": "Participar con un partido político/organización política",
+      "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+      "7.0": "No sabe/No contestó (NO LEER)",
+      "8.0": "Ninguna de las anteriores"
+    },
+    "rango": {
+      "minimo": NaN,
+      "maximo": NaN
+    }
+  },
+  "T_Q_68_1": {
+    "posicion": 202,
+    "nombre": "T_Q_68_1",
+    "etiqueta": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad las mujeres tienen una situación de desventaja respecto de los hombres )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_68_2": {
+    "posicion": 203,
+    "nombre": "T_Q_68_2",
+    "etiqueta": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad los grupos indígenas están en desventaja con respecto a los demás )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_68_3": {
+    "posicion": 204,
+    "nombre": "T_Q_68_3",
+    "etiqueta": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad las personas con discapacidad gozan de los mismos derechos que los demás )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_68_4": {
+    "posicion": 205,
+    "nombre": "T_Q_68_4",
+    "etiqueta": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (Las personas son pobres porque no trabajan lo suficiente )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_69": {
+    "posicion": 206,
+    "nombre": "Q_69",
+    "etiqueta": "¿Cuál fue su principal fuente de información acerca del pasado proceso electoral de 2024?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 10,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Radio",
+      "2.0": "TV",
+      "3.0": "Periódicos impresos",
+      "4.0": "Internet\t",
+      "5.0": "WhatsApp",
+      "6.0": "Facebook",
+      "7.0": "Instagram",
+      "8.0": "TikTok",
+      "9.0": "X (antes Twitter)",
+      "10.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 10.0
+    }
+  },
+  "Q_70": {
+    "posicion": 207,
+    "nombre": "Q_70",
+    "etiqueta": "¿Escuchó al menos alguno de los debates de las candidaturas a la gubernatura del estado?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_71": {
+    "posicion": 208,
+    "nombre": "Q_71",
+    "etiqueta": "¿Con cuál de las siguientes frases se siente usted más de acuerdo?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "La democracia es preferible a cualquier otra forma de gobierno",
+      "2.0": "En algunas circunstancias, un gobierno autoritario es preferible a uno democrático",
+      "3.0": "A la gente como uno, nos da lo mismo un régimen democrático que uno no democrático",
+      "4.0": "No contestó (NO LEER)",
+      "5.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "T_Q_72_1": {
+    "posicion": 209,
+    "nombre": "T_Q_72_1",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Iglesia)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_2": {
+    "posicion": 210,
+    "nombre": "T_Q_72_2",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Congreso Local, Diputados de Jalisco))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_3": {
+    "posicion": 211,
+    "nombre": "T_Q_72_3",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Instituto Electoral de Participación Ciudadana del Estado de Jalisco)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_4": {
+    "posicion": 212,
+    "nombre": "T_Q_72_4",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Instituto Nacional Electoral (INE))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_5": {
+    "posicion": 213,
+    "nombre": "T_Q_72_5",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Partidos Políticos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_6": {
+    "posicion": 214,
+    "nombre": "T_Q_72_6",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Gobierno)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_7": {
+    "posicion": 215,
+    "nombre": "T_Q_72_7",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Poder judicial (jueces, magistrados))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_8": {
+    "posicion": 216,
+    "nombre": "T_Q_72_8",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La policía)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_9": {
+    "posicion": 217,
+    "nombre": "T_Q_72_9",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (El ejército)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_10": {
+    "posicion": 218,
+    "nombre": "T_Q_72_10",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La marina)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_11": {
+    "posicion": 219,
+    "nombre": "T_Q_72_11",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La Fiscalía)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_72_12": {
+    "posicion": 220,
+    "nombre": "T_Q_72_12",
+    "etiqueta": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Universidad de Guadalajara)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Nada",
+      "2.0": "Poco",
+      "3.0": "Ni confío ni desconfío",
+      "4.0": "Algo",
+      "5.0": "Mucha",
+      "6.0": "No contestó (NO LEER)",
+      "7.0": "No sabría opinar (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_73_1": {
+    "posicion": 221,
+    "nombre": "T_Q_73_1",
+    "etiqueta": "En una escala del 1 al 5, ¿Qué tan de acuerdo está con las siguientes afirmaciones? (El gobierno combate la corrupción)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "T_Q_73_2": {
+    "posicion": 222,
+    "nombre": "T_Q_73_2",
+    "etiqueta": "En una escala del 1 al 5, ¿Qué tan de acuerdo está con las siguientes afirmaciones? (El gobierno involucra a las(os) ciudadanas(os) en las decisiones importantes para resolver problemas públicos)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Muy en desacuerdo",
+      "2.0": "En desacuerdo",
+      "3.0": "Ni de acuerdo, ni en desacuerdo",
+      "4.0": "De acuerdo",
+      "5.0": "Muy de acuerdo",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_74": {
+    "posicion": 223,
+    "nombre": "Q_74",
+    "etiqueta": "¿Cómo describe usted su identidad de género?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Hombre",
+      "2.0": "Mujer",
+      "3.0": "Otro",
+      "4.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 2.0
+    }
+  },
+  "Q_74_S": {
+    "posicion": 224,
+    "nombre": "Q_74_S",
+    "etiqueta": "¿Cómo describe usted su identidad de género? [Otro (especificar)]",
+    "tipo_pandas": "object",
+    "tipo_spss": "A120",
+    "valores_unicos": 0,
+    "valores_perdidos": 2418,
+    "porcentaje_perdidos": 100.0,
+    "etiquetas_valores": {
+      "": "No aplica (en blanco por filtro)"
+    },
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "Q_75": {
+    "posicion": 225,
+    "nombre": "Q_75",
+    "etiqueta": "Dígame, ¿cuántos años cumplidos tiene?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 75,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó"
+    },
+    "rango": {
+      "minimo": 18.0,
+      "maximo": 100.0
+    }
+  },
+  "Q_76": {
+    "posicion": 226,
+    "nombre": "Q_76",
+    "etiqueta": "¿Cuál es su nivel de escolaridad? (ESPERE RESPUESTA)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 17,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Primaria incompleta\t",
+      "2.0": "Primaria completa\t",
+      "3.0": "Secundaria incompleta\t",
+      "4.0": "Secundaria completa\t",
+      "5.0": "Carrera comercial incompleta\t",
+      "6.0": "Carrera comercial completa\t",
+      "7.0": "Carrera técnica incompleta\t",
+      "8.0": "Carrera técnica completa\t",
+      "9.0": "Preparatoria incompleta\t",
+      "10.0": "Preparatoria completa",
+      "11.0": "Licenciatura incompleta",
+      "12.0": "Licenciatura completa",
+      "13.0": "Maestría incompleta",
+      "14.0": "Maestría completa",
+      "15.0": "Doctorado incompleto",
+      "16.0": "Doctorado completo",
+      "17.0": "Sin estudios",
+      "18.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 18.0
+    }
+  },
+  "Q_77": {
+    "posicion": 227,
+    "nombre": "Q_77",
+    "etiqueta": "¿Actualmente usted…",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Vive con su pareja en unión libre?\t",
+      "2.0": "está separada(o)?\t",
+      "3.0": "está divorciada(o)?\t",
+      "4.0": "está casada(o)?",
+      "5.0": "está soltera(o)?",
+      "6.0": "es viuda(o)?",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_78": {
+    "posicion": 228,
+    "nombre": "Q_78",
+    "etiqueta": "La gente algunas veces se describe a sí misma como de la clase baja, clase media, o clase alta, ¿usted se describiría como de…?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Clase alta",
+      "2.0": "Clase media alta\t",
+      "3.0": "Clase media\t",
+      "4.0": "Clase media baja",
+      "5.0": "Clase baja",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_79": {
+    "posicion": 229,
+    "nombre": "Q_79",
+    "etiqueta": "¿Cuál es su ocupación principal?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Empleada(o)",
+      "2.0": "Trabajador(a) por cuenta propia\t\t",
+      "3.0": "Empresaria(o)   \t",
+      "4.0": "Hogar",
+      "5.0": "Estudiante\t",
+      "6.0": "Jubilada(o)/Pensionada(o)\t\t",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "T_Q_80_1": {
+    "posicion": 230,
+    "nombre": "T_Q_80_1",
+    "etiqueta": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Niñas(os))",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_80_2": {
+    "posicion": 231,
+    "nombre": "T_Q_80_2",
+    "etiqueta": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Personas adultas mayores)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_80_3": {
+    "posicion": 232,
+    "nombre": "T_Q_80_3",
+    "etiqueta": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Personas con discapacidad)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_81": {
+    "posicion": 233,
+    "nombre": "Q_81",
+    "etiqueta": "¿Quién se encarga principalmente de los cuidados de las personas dentro de su hogar que me acaba de mencionar?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 5,
+    "valores_perdidos": 1148,
+    "porcentaje_perdidos": 47.48,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Usted",
+      "2.0": "Un familiar: mujer",
+      "3.0": "Un familiar: hombre",
+      "4.0": "Una persona o servicios externos contratados",
+      "5.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 5.0
+    }
+  },
+  "Q_82": {
+    "posicion": 234,
+    "nombre": "Q_82",
+    "etiqueta": "Pensando en la persona que aporta la mayor parte del ingreso en este hogar, ¿cuál es su nivel de escolaridad? (ESPERE RESPUESTA)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 16,
+    "valores_perdidos": 1058,
+    "porcentaje_perdidos": 43.76,
+    "etiquetas_valores": {
+      "-1.0": "No aplica (en blanco por filtro)",
+      "1.0": "Primaria incompleta",
+      "2.0": "Primaria completa\t",
+      "3.0": "Secundaria incompleta\t",
+      "4.0": "Secundaria completa\t",
+      "5.0": "Carrera comercial incompleta\t",
+      "6.0": "Carrera comercial completa\t",
+      "7.0": "Carrera técnica incompleta\t",
+      "8.0": "Carrera técnica completa\t",
+      "9.0": "Preparatoria incompleta",
+      "10.0": "Preparatoria completa",
+      "11.0": "Licenciatura incompleta\t",
+      "12.0": "Licenciatura completa",
+      "13.0": "Maestría incompleta",
+      "14.0": "Maestría completa",
+      "15.0": "Doctorado incompleto",
+      "16.0": "Doctorado completo",
+      "17.0": "Sin estudios",
+      "18.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 18.0
+    }
+  },
+  "T_Q_83_1": {
+    "posicion": 235,
+    "nombre": "T_Q_83_1",
+    "etiqueta": "¿Su vivienda tiene… (Estufa de gas o eléctrica)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_83_2": {
+    "posicion": 236,
+    "nombre": "T_Q_83_2",
+    "etiqueta": "¿Su vivienda tiene… (Piso con material o acabado distinto a tierra o cemento)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "T_Q_84_1": {
+    "posicion": 237,
+    "nombre": "T_Q_84_1",
+    "etiqueta": "En esta vivienda, ¿cuántos cuartos se usan para dormir sin contar pasillos, ni baños?  (No sabe/No contestó = 99) (Número de cuartos que se usan para dormir\t\t\t\t\t\t)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 10,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 8.0
+    }
+  },
+  "T_Q_84_2": {
+    "posicion": 238,
+    "nombre": "T_Q_84_2",
+    "etiqueta": "En esta vivienda, ¿cuántos cuartos se usan para dormir sin contar pasillos, ni baños?  (No sabe/No contestó = 99) (Número de cuartos en total )",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 14,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 12.0
+    }
+  },
+  "Q_85": {
+    "posicion": 239,
+    "nombre": "Q_85",
+    "etiqueta": "¿Cuántos baños completos con regadera y WC hay para uso exclusivo de los integrantes de su hogar?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 8,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_86": {
+    "posicion": 240,
+    "nombre": "Q_86",
+    "etiqueta": "Contando todos los focos que utiliza para iluminar su hogar, incluyendo los de techos, paredes y lámparas de buró o piso, dígame ¿cuántos focos tiene su vivienda?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "De 0 a 5 focos",
+      "2.0": "De 6 a 10 focos",
+      "3.0": "De 11 a 15 focos",
+      "4.0": "De 16 a 20 focos",
+      "5.0": "21 o más",
+      "6.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_87": {
+    "posicion": 241,
+    "nombre": "Q_87",
+    "etiqueta": "¿Cuántos automóviles o camionetas tienen en su hogar, incluyendo camionetas cerradas, o con cabina o caja?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 8.0
+    }
+  },
+  "Q_88": {
+    "posicion": 242,
+    "nombre": "Q_88",
+    "etiqueta": "Sin tomar en cuenta la conexión móvil que pudiera tener desde algún celular ¿este hogar cuenta con internet?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 3,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Sí",
+      "2.0": "No",
+      "3.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 3.0
+    }
+  },
+  "Q_89": {
+    "posicion": 243,
+    "nombre": "Q_89",
+    "etiqueta": "De todas las personas de 14 años o más que viven en el hogar, ¿cuántas trabajaron en el último mes?",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-2.0": "No sabe / No contestó"
+    },
+    "rango": {
+      "minimo": -2.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_90": {
+    "posicion": 244,
+    "nombre": "Q_90",
+    "etiqueta": "La vivienda que habita es…",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 7,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "Propia y totalmente pagada\t",
+      "2.0": "Propia y la está pagando\t",
+      "3.0": "Propia y está hipotecada\t",
+      "4.0": "Rentada o alquilada",
+      "5.0": "Prestada o la está cuidando\t",
+      "6.0": "Intestada o está en litigio",
+      "7.0": "No sabe/No contestó (NO LEER)"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 7.0
+    }
+  },
+  "Q_91": {
+    "posicion": 245,
+    "nombre": "Q_91",
+    "etiqueta": "Para que mi coordinador pueda supervisar mi trabajo, ¿sería usted tan amable de decirme su teléfono (NO INSISTIR)",
+    "tipo_pandas": "object",
+    "tipo_spss": "A4096",
+    "valores_unicos": 979,
+    "valores_perdidos": 1102,
+    "porcentaje_perdidos": 45.57,
+    "etiquetas_valores": {
+      "1": "No sabe / No contestó"
+    },
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "T_Q_92_1": {
+    "posicion": 246,
+    "nombre": "T_Q_92_1",
+    "etiqueta": "Domicilio (Calle)",
+    "tipo_pandas": "object",
+    "tipo_spss": "A4096",
+    "valores_unicos": 814,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "T_Q_92_2": {
+    "posicion": 247,
+    "nombre": "T_Q_92_2",
+    "etiqueta": "Domicilio (Número)",
+    "tipo_pandas": "object",
+    "tipo_spss": "A4096",
+    "valores_unicos": 1092,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "T_Q_92_3": {
+    "posicion": 248,
+    "nombre": "T_Q_92_3",
+    "etiqueta": "Domicilio (Colonia)",
+    "tipo_pandas": "object",
+    "tipo_spss": "A4096",
+    "valores_unicos": 157,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "Q_94": {
+    "posicion": 249,
+    "nombre": "Q_94",
+    "etiqueta": "Municipio",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "El Salto",
+      "2.0": "Guadalajara",
+      "3.0": "San Pedro Tlaquepaque",
+      "4.0": "Tlajomulco de Zúñiga",
+      "5.0": "Tonalá",
+      "6.0": "Zapopan"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 6.0
+    }
+  },
+  "Q_95": {
+    "posicion": 250,
+    "nombre": "Q_95",
+    "etiqueta": "Número de AGEB",
+    "tipo_pandas": "object",
+    "tipo_spss": "A120",
+    "valores_unicos": 149,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": null,
+      "maximo": null
+    }
+  },
+  "Q_96": {
+    "posicion": 251,
+    "nombre": "Q_96",
+    "etiqueta": "Número de manzana",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 60,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 86.0
+    }
+  },
+  "T_Q_98_1": {
+    "posicion": 252,
+    "nombre": "T_Q_98_1",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Nadie en casa)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 45,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 55.0
+    }
+  },
+  "T_Q_98_2": {
+    "posicion": 253,
+    "nombre": "T_Q_98_2",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Desocupada)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 13,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 15.0
+    }
+  },
+  "T_Q_98_3": {
+    "posicion": 254,
+    "nombre": "T_Q_98_3",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Se negó a responder)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 12,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 12.0
+    }
+  },
+  "T_Q_98_4": {
+    "posicion": 255,
+    "nombre": "T_Q_98_4",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Cortó entrevista)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 6,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 8.0
+    }
+  },
+  "T_Q_98_5": {
+    "posicion": 256,
+    "nombre": "T_Q_98_5",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Residente temporal)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 9,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 8.0
+    }
+  },
+  "T_Q_98_6": {
+    "posicion": 257,
+    "nombre": "T_Q_98_6",
+    "etiqueta": "Registro de intentos para lograr un caso efectivo (Perfil inadecuado)",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 22,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 0.0,
+      "maximo": 21.0
+    }
+  },
+  "SEXO": {
+    "posicion": 258,
+    "nombre": "SEXO",
+    "etiqueta": "Sexo de la persona encuestada",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 2,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-1.0": "No se puede determinar",
+      "1.0": "Hombre",
+      "2.0": "Mujer"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 2.0
+    }
+  },
+  "CALIDAD_VIDA": {
+    "posicion": 259,
+    "nombre": "CALIDAD_VIDA",
+    "etiqueta": "Niveles de calidad de vida",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-1.0": "No sabe / No contestó",
+      "1.0": "1-2",
+      "2.0": "3",
+      "3.0": "4-5"
+    },
+    "rango": {
+      "minimo": -1.0,
+      "maximo": 3.0
+    }
+  },
+  "EDAD": {
+    "posicion": 260,
+    "nombre": "EDAD",
+    "etiqueta": "Rangos de edad",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-1.0": "No sabe / No contestó",
+      "1.0": "18-29",
+      "2.0": "30-44",
+      "3.0": "45-59",
+      "4.0": "60+"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "ESC": {
+    "posicion": 261,
+    "nombre": "ESC",
+    "etiqueta": "Niveles de escolaridad",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "-1.0": "No sabe / No contestó",
+      "1.0": "Sec<",
+      "2.0": "Prep",
+      "3.0": "Univ+"
+    },
+    "rango": {
+      "minimo": -1.0,
+      "maximo": 3.0
+    }
+  },
+  "IND_SE2024": {
+    "posicion": 262,
+    "nombre": "IND_SE2024",
+    "etiqueta": "Total de puntos según el modelo para calcular el Nivel Socioeconómico con base en la AMAI 2022",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 214,
+    "valores_perdidos": 59,
+    "porcentaje_perdidos": 2.44,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 14.0,
+      "maximo": 300.0
+    }
+  },
+  "NSE2024": {
+    "posicion": 263,
+    "nombre": "NSE2024",
+    "etiqueta": "Nivel Socioeconómico con base en la AMAI 2022",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 8,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "E",
+      "2.0": "D",
+      "3.0": "D+",
+      "4.0": "C-",
+      "5.0": "C",
+      "6.0": "C+",
+      "7.0": "A/B",
+      "8.0": "Sin datos suficientes"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 8.0
+    }
+  },
+  "NSE2024_C": {
+    "posicion": 264,
+    "nombre": "NSE2024_C",
+    "etiqueta": "Clasificación de Nivel Socioeconómico con base en la AMAI 2022",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.0",
+    "valores_unicos": 4,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {
+      "1.0": "D+/D/E",
+      "2.0": "C/C-",
+      "3.0": "A/B/C+",
+      "4.0": "SIN DATOS SUFICIENTES"
+    },
+    "rango": {
+      "minimo": 1.0,
+      "maximo": 4.0
+    }
+  },
+  "FACTOR": {
+    "posicion": 265,
+    "nombre": "FACTOR",
+    "etiqueta": "Factor de expansión / ponderador con información del Censo de Población y Vivienda de 2020 del INEGI",
+    "tipo_pandas": "float64",
+    "tipo_spss": "F8.2",
+    "valores_unicos": 48,
+    "valores_perdidos": 0,
+    "porcentaje_perdidos": 0.0,
+    "etiquetas_valores": {},
+    "rango": {
+      "minimo": 264.03225806451616,
+      "maximo": 4272.25
+    }
+  }
+}

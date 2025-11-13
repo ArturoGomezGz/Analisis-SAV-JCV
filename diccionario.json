@@ -1,0 +1,3109 @@
+{
+    "SbjNum": {
+        "descripcion": "Folio identificador del cuestionario",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Date": {
+        "descripcion": "Fecha de aplicación del cuestionario",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Duration": {
+        "descripcion": "Duración de aplicación del cuestionario",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Q_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está usted con su vida?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy baja” y 5 significa \"Muy alta\".  ¿Cómo calificaría su calidad de vida?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy baja",
+            "2.0": "Algo baja",
+            "3.0": "Ni baja, ni alta",
+            "4.0": "Algo alta",
+            "5.0": "Muy alta",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada feliz” y 5 significa \"Muy feliz\".  En general, ¿qué tan feliz es usted?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada feliz",
+            "2.0": "Poco feliz",
+            "3.0": "Ni feliz, ni infeliz",
+            "4.0": "Algo feliz",
+            "5.0": "Muy feliz",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_4": {
+        "descripcion": "¿Cuál es su actividad diaria principal?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Trabajo",
+            "2.0": "Estudios",
+            "3.0": "Hogar",
+            "4.0": "Otra actividad, ¿cuál?",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_4_S": {
+        "descripcion": "¿Cuál es su actividad diaria principal? [Otro (especificar)]",
+        "tipo": "texto",
+        "valores": {
+            "": "No aplica (en blanco por filtro)"
+        }
+    },
+    "Q_5": {
+        "descripcion": "¿Qué tan satisfecha(o) está con su actividad diaria principal (trabajo, estudios, otra)?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_6": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con su vida afectiva o emocional?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_7": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con su vida familiar?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_8": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con su pareja?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No aplica (no tiene pareja)",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_9": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus vecinos?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_10": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus amigos?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_11": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Cómo se siente usted con sus compañeros de trabajo o escuela?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No aplica (no trabaja, no estudia)",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_12_1": {
+        "descripcion": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Tratan de estar juntos en algún momento del día (para desayunar, comer, cenar o ver televisión)?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica [vive sola(o)]",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_12_2": {
+        "descripcion": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se reparten o dividen las tareas de la casa (limpieza, pagos, arreglo de la casa)?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica [vive sola(o)]",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_12_3": {
+        "descripcion": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se felicitan cuando hacen bien las cosas?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica [vive sola(o)]",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_12_4": {
+        "descripcion": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se gritan e insultan cuando discuten?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica [vive sola(o)]",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_12_5": {
+        "descripcion": "¿Cómo es la relación entre las personas que viven en su casa? Dígame por favor con cuáles se identifica: (¿Se han peleado tan fuerte que han llegado a los golpes?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica [vive sola(o)]",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_1": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Hacer de comer)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_2": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Hacer el aseo)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_3": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Cuidar y educar a los niños)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_4": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Proveer el dinero)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_5": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Administrar el dinero)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_13_6": {
+        "descripcion": "En su hogar, quién realiza las siguientes actividades la mayor parte de las veces: (Cuidar a enfermos y a adultos mayores)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Un hombre",
+            "2.0": "Una mujer",
+            "3.0": "Los dos por igual (NO LEER)",
+            "4.0": "No aplica (NO LEER)",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_14": {
+        "descripcion": "Ahora vamos a hablar sobre algunos aspectos de su situación económica. En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\"  ¿Qué tan satisfecha(o) se siente con su situación económica actual?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_15": {
+        "descripcion": "Comparada con la posición social que tuvieron sus padres, ¿cómo diría que es su posición social actual? (LEA OPCIONES)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Más baja que la de sus padres",
+            "2.0": "Igual que la de sus padres\t",
+            "3.0": "Más alta que la de sus padres",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_16": {
+        "descripcion": "Considerando todas las fuentes de ingreso del hogar, ¿aproximadamente cuál es el porcentaje que usted aporta?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe/No contestó"
+        }
+    },
+    "Q_17": {
+        "descripcion": "Con el total del ingreso familiar, diría usted que…(LEA OPCIONES Y MARQUE UNA RESPUESTA)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Les alcanza bien y pueden ahorrar",
+            "2.0": "No les alcanza y tienen dificultades",
+            "3.0": "Les alcanza justo, sin grandes dificultades",
+            "4.0": "No les alcanza y tienen grandes dificultades",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_18": {
+        "descripcion": "En los últimos 3 meses, por falta de dinero u otros recursos, ¿alguna vez usted se preocupó de que los alimentos se acabaran en su hogar?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_19": {
+        "descripcion": "En comparación con el año pasado, diría usted que su situación económica personal...",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Ha mejorado",
+            "2.0": "Ha empeorado",
+            "3.0": "Sigue igual",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_20": {
+        "descripcion": "Actualmente, ¿usted tiene un trabajo remunerado?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_21": {
+        "descripcion": "¿Es usted la persona que aporta la mayor parte del ingreso en este hogar?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_22": {
+        "descripcion": "Ahora le voy a preguntar sobre su salud. Por favor dígame, en una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿cómo se siente con su salud?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O1": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O2": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O3": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O4": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O5": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O6": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O7": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O8": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_23_O9": {
+        "descripcion": "¿A cuáles servicios de salud tiene usted acceso? (A través de una afiliación directa o por parte de algún familiar)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "IMSS",
+            "2.0": "ISSSTE",
+            "3.0": "Militar",
+            "4.0": "PEMEX",
+            "5.0": "Servicios médicos privados",
+            "6.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "7.0": "Centros de salud municipales",
+            "8.0": "Ninguno de las anteriores",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_24": {
+        "descripcion": "¿Qué servicio de salud utiliza con mayor frecuencia?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "IMSS/ ISSSTE/ MILITAR/ PEMEX",
+            "2.0": "Consulta con médico privado",
+            "3.0": "IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular)",
+            "4.0": "Médicos de farmacia\t",
+            "5.0": "Centros de Salud Municipales",
+            "6.0": "Otro servicio, ¿cuál?",
+            "7.0": "No utilizo ninguno (NO LEER)",
+            "8.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_24_S": {
+        "descripcion": "¿Qué servicio de salud utiliza con mayor frecuencia? [Otro (especificar)]",
+        "tipo": "texto",
+        "valores": {
+            "": "No aplica (en blanco por filtro)"
+        }
+    },
+    "T_Q_25_1": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Calidad del servicio)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_25_2": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Instalaciones)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_25_3": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Médicos)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_25_4": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Tiempo que tarda en ser atendido)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_25_5": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Disponibilidad de medicinas)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_25_6": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS (Atención recibida)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_1": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Calidad del servi",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_2": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Instalaciones)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_3": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Médicos)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_4": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Tiempo que tarda",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_5": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Disponibilidad de",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_26_6": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  IMSS-Bienestar (antes Instituto de Salud para el Bienestar y Seguro Popular) (Atención recibid",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_1": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Calidad del servicio)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_2": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Instalaciones)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_3": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Médicos)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_4": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Tiempo que tarda en ser atendido)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_5": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Disponibilidad de medicinas)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_27_6": {
+        "descripcion": "En una escala del 1 al 5, en donde 1 es \"Muy malo\" y 5 \"Muy bueno\", califique los siguientes aspectos del servicio médico que recibe cuando tienen que acudir:  Centros de salud municipales (Atención recibida)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni malo, ni bueno",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No lo ha utilizado",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente contenta/o)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente tranquila/o)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente angustiada/o o asustada/o)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_4": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente triste)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_5": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se siente enojada/o)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_6": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Enfrenta problemas para dormir)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_7": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Le cuesta trabajo concentrarse en lo que hace)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_8": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Se le olvidan las cosas)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_28_9": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nunca\" y 5 \"Siempre\", para cada una de las siguientes frases, dígame con qué frecuencia: (Enfrenta problemas para relacionarse con las personas)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_29_1": {
+        "descripcion": "De quienes viven en este hogar, alguna de las personas tiene problemas de: (Alcoholismo)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_29_2": {
+        "descripcion": "De quienes viven en este hogar, alguna de las personas tiene problemas de: (Drogadicción)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_1": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Diabetes )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_2": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Hipertensión)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_3": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Obesidad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_4": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad oncológica (cáncer))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_5": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad cardiaca)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_30_6": {
+        "descripcion": "¿Usted padece de alguna de las siguientes enfermedades? (Enfermedad pulmonar )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_31": {
+        "descripcion": "¿Usted o alguna de las personas con las que vive en el hogar tiene algún tipo de discapacidad?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_32": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la educación escolar que tiene?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_33": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está con el uso del tiempo libre que tiene?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": " Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O1": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O2": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O3": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O4": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O5": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O6": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O7": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O8": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O9": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O10": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O11": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O12": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O13": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_34_O14": {
+        "descripcion": "Normalmente, ¿a qué destina usted la mayor proporción (cantidad) de su tiempo libre? Puede seleccionar más de una respuesta",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "A descansar",
+            "2.0": "A reunirme con mis amigos",
+            "3.0": "A reunirme con mis familiares",
+            "4.0": "A hacer un servicio comunitario",
+            "5.0": "Ir al cine",
+            "6.0": "Leer libros",
+            "7.0": "Practicar una actividad física o un deporte",
+            "8.0": "Ver televisión",
+            "9.0": "Pasear en una plaza comercial",
+            "10.0": "Ir a un museo, al teatro o a un espectáculo de danza",
+            "11.0": "Ir a un concierto o un espectáculo de música",
+            "12.0": "Asistir a un evento deportivo",
+            "13.0": "Asistir a actividades culturales de manera virtual",
+            "14.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_35": {
+        "descripcion": "Ahora le voy a preguntar sobre su vivienda. En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o) y 5 significa \"Muy satisfecha(o)\".  En general, ¿qué tan satisfecha(o) está con la casa en la que vive?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio del agua)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El mantenimiento del sistema de alca",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio de recolección de basur",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_4": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (El servicio de alumbrado público)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_5": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (La disponibilidad de áreas verdes y",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_36_6": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan satisfecha(o) está con la calidad de cada uno de los siguientes servicios públicos en su colonia/barrio? (Las calles y la pavimentación)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Parques)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Mercado)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Unidades deportivas)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_4": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Ciclovías)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_5": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Banquetas)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_6": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Paraderos de transporte)",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_37_7": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Muy malo\" y 5 significa \"Muy bueno\".  En general, ¿cuál es el estado de los siguientes espacios públicos en su colonia? O dígame si no cuenta con ese espacio público. (Espacios para personas con discapacida",
+        "tipo": "texto",
+        "valores": {
+            "0.0": "No tiene",
+            "1.0": "Muy malo",
+            "2.0": "Malo",
+            "3.0": "Ni bueno, ni malo",
+            "4.0": "Bueno",
+            "5.0": "Muy bueno",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_38": {
+        "descripcion": "¿Qué medio de transporte usa usted principalmente para desplazarse a su trabajo, oficina, escuela o actividades diarias? LEER OPCIONES.",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Camión / Macrobús\t\t\t\t",
+            "2.0": "Taxi / Uber\t\t   \t\t\t",
+            "3.0": "Vehículo particular\t\t\t\t",
+            "4.0": "Motocicleta\t\t\t",
+            "5.0": "Bicicleta\t\t",
+            "6.0": "Tren Ligero",
+            "7.0": "Caminando",
+            "8.0": "Mototaxi",
+            "9.0": "Scooter/patín eléctrico",
+            "10.0": "No aplica (persona sin movilidad, por enfermedad o discapacidad [NO LEER])",
+            "11.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_1": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Espera menos de 15 minutos entre una unidad y otra?)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_2": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Regularmente va usted “apretado”? )",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_3": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Las unidades se encuentran en buen estado y limpias?)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_4": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Los choferes o conductores respetan los señalamientos de tránsito?)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_5": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿El chofer o conductor lo trata a usted con respeto y amabilidad?)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_39_6": {
+        "descripcion": "Conteste sí o no a las siguientes preguntas: Cuando usted utiliza el camión/macrobús...  (¿Se siente seguro durante su traslado? )",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no utiliza el camión/macrobús [NO LEER])",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_40": {
+        "descripcion": "En un día normal, ¿cuánto tiempo dedica a transportarse?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó",
+            "-1.0": "No aplica (en blanco por filtro)"
+        }
+    },
+    "Q_40_C": {
+        "descripcion": "Rangos de tiempo que dedica a transportarse diariamente",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó",
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "No me desplazo",
+            "2.0": "Hasta 15 minutos",
+            "3.0": "De 16 a 30 minutos",
+            "4.0": "De 31 a 45 minutos",
+            "5.0": "De 46 a 60 minutos",
+            "6.0": "De 61 a 90 minutos",
+            "7.0": "De 91 a 120 minutos",
+            "8.0": "Más de 120 minutos"
+        }
+    },
+    "Q_41": {
+        "descripcion": "¿Es usted beneficiario del apoyo al transporte (adulto mayor, estudiante, mujer, persona con discapacidad)?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_42": {
+        "descripcion": "¿Cuánto gasta en el transporte público al día?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó",
+            "-1.0": "No aplica (en blanco por filtro)"
+        }
+    },
+    "Q_42_C": {
+        "descripcion": "Rangos de gasto diario en el transporte público",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó",
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Nada",
+            "2.0": "Menos de 20 pesos",
+            "3.0": "Entre 20 y 39 pesos",
+            "4.0": "Entre 40 y 79 pesos",
+            "5.0": "80 pesos o más"
+        }
+    },
+    "T_Q_43_1": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto al peatón y al ciclista )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_2": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El estado actual de las calles (incluido el balizamiento) )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_3": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (La señalización vial)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_4": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El desempeño de los agentes viales)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_5": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (La coordinación y funcionalidad de los semáforos)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_6": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto de motociclistas a las normas viales)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_43_7": {
+        "descripcion": "Ahora le voy a pedir que me indique si está satisfecha(o) o insatisfecha(o) con los siguientes aspectos relacionados con el tránsito y vialidad en la ciudad. (El respeto de ciclistas a las normas viales )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)",
+            "4.0": "Algo satisfecha(o)",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_44": {
+        "descripcion": "¿Usted, con qué frecuencia maneja?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Diariamente\t",
+            "2.0": "Varias veces a la semana\t",
+            "3.0": "Al menos una vez a la semana\t",
+            "4.0": "Rara vez\t",
+            "5.0": "Nunca",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_45": {
+        "descripcion": "¿Ha sido infraccionado por exceso de velocidad en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O1": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O2": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O3": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O4": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O5": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_46_O6": {
+        "descripcion": "¿Cuáles son las conductas más riesgosas al conducir? (seleccione todas las que correspondan según la respuesta)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Exceso de los límites de velocidad\t",
+            "2.0": "Manejar en estado de ebriedad",
+            "3.0": "Conducción distraída (usar el celular, maquillarse, comer)",
+            "4.0": "Conducción imprudente (zigzag, rebase inseguro, no ceder el paso, no respetar el alto del semáforo)",
+            "5.0": "Falta de uso de cinturón de seguridad",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_47": {
+        "descripcion": "¿En cuántos accidentes de tránsito ha estado involucrado durante los últimos cinco años?  Por ejemplo: atropellamientos, choques graves, muerte o pérdida de algún familiar o conocido.",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó",
+            "-1.0": "No aplica (en blanco por filtro)"
+        }
+    },
+    "Q_48": {
+        "descripcion": "Con qué frecuencia usa el cinturón de seguridad mientras maneja?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Nunca",
+            "2.0": "Pocas veces",
+            "3.0": "A veces sí y a veces no",
+            "4.0": "La mayoría de las veces",
+            "5.0": "Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_49": {
+        "descripcion": "Ahora le voy a preguntar algunos aspectos de la seguridad. ¿Considera usted que vivir en esta CIUDAD es nada seguro, poco seguro, ni seguro ni inseguro, algo seguro, o muy seguro? (INSISTIR)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada seguro\t",
+            "2.0": "Poco seguro\t",
+            "3.0": "Ni seguro, ni inseguro\t",
+            "4.0": "Algo seguro\t",
+            "5.0": "Muy seguro",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_50": {
+        "descripcion": "¿Considera usted que vivir en esta COLONIA es nada seguro, poco seguro, ni seguro, ni inseguro, algo seguro o muy seguro? (INSISTIR)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada seguro\t",
+            "2.0": "Poco seguro\t",
+            "3.0": "Ni seguro, ni inseguro\t",
+            "4.0": "Algo seguro",
+            "5.0": "Muy seguro",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_51": {
+        "descripcion": "¿Fue usted víctima de algún delito en los últimos doce meses?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí, de un delito\t",
+            "2.0": "Sí, de más de un delito\t\t",
+            "3.0": "No",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_52": {
+        "descripcion": "¿De qué tipo de delito fue víctima? LEER OPCIONES (Si fue víctima de más de un delito, anote el de mayor impacto)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Robo\t",
+            "2.0": "Delito sexual",
+            "3.0": "Lesiones",
+            "4.0": "Fraude",
+            "5.0": "Secuestro\t",
+            "6.0": "Extorsión telefónica",
+            "7.0": "Intento de homicidio\t",
+            "8.0": "Otro delito",
+            "9.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_53": {
+        "descripcion": "¿Lo denunció a las autoridades?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_54": {
+        "descripcion": "¿Por qué sí? (Seleccionar únicamente la razón principal)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Por el seguro",
+            "2.0": "Para recuperar sus cosas",
+            "3.0": "Para que la persona delincuente reciba el castigo que merece",
+            "4.0": "Para obtener la reparación del daño",
+            "5.0": "Para deslindar responsabilidades",
+            "6.0": "Otra razón",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_55": {
+        "descripcion": "¿Por qué no? (Seleccionar únicamente la razón principal)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Delito de poca importancia",
+            "2.0": "Desconfianza en la autoridad",
+            "3.0": "No sirve para nada / Pérdida de tiempo",
+            "4.0": "No sabía en donde denunciar",
+            "5.0": "No tenía pruebas",
+            "6.0": "Por actitud negativa de la autoridad",
+            "7.0": "Por miedo al agresor(es) o que la/lo extorsionen",
+            "8.0": "Trámites largos y difíciles",
+            "9.0": "Ubicación de la Fiscalía",
+            "10.0": "Otra razón",
+            "11.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_56": {
+        "descripcion": "En caso de ser víctima de un delito, ¿haría justicia por su propia mano?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_57": {
+        "descripcion": "¿Tiene algún familiar que se encuentre desaparecido?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_58_1": {
+        "descripcion": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) en la calle)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Físicamente",
+            "2.0": "Verbalmente",
+            "3.0": "Física y verbalmente",
+            "4.0": "No he sido agredida(o)",
+            "5.0": "No sabe/No contestó (NO LEER)",
+            "6.0": "No aplica (NO LEER)"
+        }
+    },
+    "T_Q_58_2": {
+        "descripcion": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) por mi pareja)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Físicamente",
+            "2.0": "Verbalmente",
+            "3.0": "Física y verbalmente",
+            "4.0": "No he sido agredida(o)",
+            "5.0": "No sabe/No contestó (NO LEER)",
+            "6.0": "No aplica (NO LEER)"
+        }
+    },
+    "T_Q_58_3": {
+        "descripcion": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) por mi vecino(a))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Físicamente",
+            "2.0": "Verbalmente",
+            "3.0": "Física y verbalmente",
+            "4.0": "No he sido agredida(o)",
+            "5.0": "No sabe/No contestó (NO LEER)",
+            "6.0": "No aplica (NO LEER)"
+        }
+    },
+    "T_Q_58_4": {
+        "descripcion": "En los últimos 12 meses, dígame si le ha ocurrido alguna de las siguientes situaciones: (He sido agredida(o) en mi trabajo o escuela)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Físicamente",
+            "2.0": "Verbalmente",
+            "3.0": "Física y verbalmente",
+            "4.0": "No he sido agredida(o)",
+            "5.0": "No sabe/No contestó (NO LEER)",
+            "6.0": "No aplica (NO LEER)"
+        }
+    },
+    "T_Q_59_1": {
+        "descripcion": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En la calle)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no estudia, no trabaja)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_59_2": {
+        "descripcion": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En mi escuela)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no estudia, no trabaja)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_59_3": {
+        "descripcion": "En los últimos 12 meses, ¿ha sido acosada(o) sexualmente...? (En mi trabajo)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No aplica (no estudia, no trabaja)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_60_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La calidad del aire)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_60_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La calidad del agua de la llave)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_60_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (El nivel de ruido de la ciudad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_60_4": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La cantidad de árboles en la ciudad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_60_5": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o)\" y 5 significa \"Muy satisfecha(o)\".  ¿Qué tan insatisfecha(o) o satisfecha(o) está usted en cuanto a la situación en los siguientes aspectos? (La limpieza de las calles)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), Ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_61_1": {
+        "descripcion": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Junta vecinal o asociación de colonos)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_61_2": {
+        "descripcion": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Organización educativa como asociación de padres de familia o de exalumnos)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_61_3": {
+        "descripcion": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Partido político/ Organización política)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_61_4": {
+        "descripcion": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Iglesia, parroquia o grupo religioso)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_61_5": {
+        "descripcion": "Le voy a leer una lista de organizaciones, conteste para cada una si actualmente es miembro. (Asociación de asistencia social u organismos no gubernamentales)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_62": {
+        "descripcion": "En una escala del 1 al 5, donde 1 significa \"Nada satisfecha(o) y 5 significa \"Muy satisfecha(o)\",  ¿cuál es su nivel de satisfacción con la igualdad que existe en la ciudad? (TARJETA 1)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada satisfecha(o)\t",
+            "2.0": "Poco satisfecha(o)\t",
+            "3.0": "Ni satisfecha(o), ni insatisfecha(o)\t",
+            "4.0": "Algo satisfecha(o)\t",
+            "5.0": "Muy satisfecha(o)",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_1": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su apariencia física (Tatuajes, piercings, vestimenta))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_2": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su género)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_3": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por nivel económico o social)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_4": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por sus creencias y valores)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_5": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por sus posiciones políticas)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_6": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su preferencia sexual)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_7": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su estado civil)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_8": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su edad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_9": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por alguna discapacidad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_10": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su origen étnico)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_63_11": {
+        "descripcion": "En el último año (últimos 12 meses), ¿por alguno de los siguientes motivos usted ha sido discriminada(o) o maltratada(o)? (Por su color de piel)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_64_1": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Cuánto le interesan los asuntos públicos y la política?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada/ nunca\t",
+            "2.0": "Poco\t",
+            "3.0": "A veces sí, a veces no",
+            "4.0": "Algo\t",
+            "5.0": "Mucho/ Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_64_2": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Qué tan seguido lee el periódico, escucha o ve noticias?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada/ nunca\t",
+            "2.0": "Poco\t",
+            "3.0": "A veces sí, a veces no",
+            "4.0": "Algo\t",
+            "5.0": "Mucho/ Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_64_3": {
+        "descripcion": "En una escala del 1 al 5, donde 1 es \"Nada/nunca\" y 5 es \"Mucho/siempre\", por favor dígame:  (¿Qué tan seguido habla de asuntos públicos?)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada/ nunca\t",
+            "2.0": "Poco\t",
+            "3.0": "A veces sí, a veces no",
+            "4.0": "Algo\t",
+            "5.0": "Mucho/ Siempre",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_65_1": {
+        "descripcion": "¿Podría decirme cuánta confianza tiene en...? (Sus vecinos )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Ninguna",
+            "2.0": "Mucha",
+            "3.0": "No aplica (ni trabaja, ni estudia)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_65_2": {
+        "descripcion": "¿Podría decirme cuánta confianza tiene en...? (Personas con las que trabaja y/o estudia )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Ninguna",
+            "2.0": "Mucha",
+            "3.0": "No aplica (ni trabaja, ni estudia)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_65_3": {
+        "descripcion": "¿Podría decirme cuánta confianza tiene en...? (Personas con las que usted se encuentra en la calle)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Ninguna",
+            "2.0": "Mucha",
+            "3.0": "No aplica (ni trabaja, ni estudia)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_65_4": {
+        "descripcion": "¿Podría decirme cuánta confianza tiene en...? (Sus familiares )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Ninguna",
+            "2.0": "Mucha",
+            "3.0": "No aplica (ni trabaja, ni estudia)",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_1": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Votar )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_2": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Firmar peticiones)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_3": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Protestar o manifestarse )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_4": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Compartir información en redes sociales )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_5": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar con un partido político/ organización política)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_6": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar en una organización comunitaria)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_66_7": {
+        "descripcion": "¿Cuáles son las formas de participación política y social que usted está dispuesta(o) a realizar? (Participar en actividades de colectivos ciudadanos )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_67_O1": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O2": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O3": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O4": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O5": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O6": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O7": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "Q_67_O8": {
+        "descripcion": "De las siguientes formas de participación ciudadana, ¿en cuáles participó en los últimos 12 meses?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Votar",
+            "2.0": "Firmar peticiones",
+            "3.0": "Protestar o manifestarse",
+            "4.0": "Compartir información en redes sociales",
+            "5.0": "Participar con un partido político/organización política",
+            "6.0": "Participar en una organización comunitaria/ colectivos ciudadanos",
+            "7.0": "No sabe/No contestó (NO LEER)",
+            "8.0": "Ninguna de las anteriores"
+        }
+    },
+    "T_Q_68_1": {
+        "descripcion": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad las mujeres tienen una situación de desventaja respecto de los hombres )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_68_2": {
+        "descripcion": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad los grupos indígenas están en desventaja con respecto a los demás )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_68_3": {
+        "descripcion": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (En nuestra sociedad las personas con discapacidad gozan de los mismos derechos que los demás )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_68_4": {
+        "descripcion": "Para cada una de las siguientes frases, dígame qué tan de acuerdo está con cada una: (Las personas son pobres porque no trabajan lo suficiente )",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_69": {
+        "descripcion": "¿Cuál fue su principal fuente de información acerca del pasado proceso electoral de 2024?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Radio",
+            "2.0": "TV",
+            "3.0": "Periódicos impresos",
+            "4.0": "Internet\t",
+            "5.0": "WhatsApp",
+            "6.0": "Facebook",
+            "7.0": "Instagram",
+            "8.0": "TikTok",
+            "9.0": "X (antes Twitter)",
+            "10.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_70": {
+        "descripcion": "¿Escuchó al menos alguno de los debates de las candidaturas a la gubernatura del estado?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_71": {
+        "descripcion": "¿Con cuál de las siguientes frases se siente usted más de acuerdo?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "La democracia es preferible a cualquier otra forma de gobierno",
+            "2.0": "En algunas circunstancias, un gobierno autoritario es preferible a uno democrático",
+            "3.0": "A la gente como uno, nos da lo mismo un régimen democrático que uno no democrático",
+            "4.0": "No contestó (NO LEER)",
+            "5.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_1": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Iglesia)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_2": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Congreso Local, Diputados de Jalisco))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_3": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Instituto Electoral de Participación Ciudadana del Estado de Jalisco)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_4": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Instituto Nacional Electoral (INE))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_5": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Partidos Políticos)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_6": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Gobierno)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_7": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Poder judicial (jueces, magistrados))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_8": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La policía)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_9": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (El ejército)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_10": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La marina)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_11": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (La Fiscalía)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_72_12": {
+        "descripcion": "En escala del 1 al 5, donde 1 es \"Nada\" y 5 es \"Mucha\"  ¿Qué tanta confianza tiene usted en cada una de las siguientes instituciones? (Universidad de Guadalajara)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Nada",
+            "2.0": "Poco",
+            "3.0": "Ni confío ni desconfío",
+            "4.0": "Algo",
+            "5.0": "Mucha",
+            "6.0": "No contestó (NO LEER)",
+            "7.0": "No sabría opinar (NO LEER)"
+        }
+    },
+    "T_Q_73_1": {
+        "descripcion": "En una escala del 1 al 5, ¿Qué tan de acuerdo está con las siguientes afirmaciones? (El gobierno combate la corrupción)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_73_2": {
+        "descripcion": "En una escala del 1 al 5, ¿Qué tan de acuerdo está con las siguientes afirmaciones? (El gobierno involucra a las(os) ciudadanas(os) en las decisiones importantes para resolver problemas públicos)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Muy en desacuerdo",
+            "2.0": "En desacuerdo",
+            "3.0": "Ni de acuerdo, ni en desacuerdo",
+            "4.0": "De acuerdo",
+            "5.0": "Muy de acuerdo",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_74": {
+        "descripcion": "¿Cómo describe usted su identidad de género?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Hombre",
+            "2.0": "Mujer",
+            "3.0": "Otro",
+            "4.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_74_S": {
+        "descripcion": "¿Cómo describe usted su identidad de género? [Otro (especificar)]",
+        "tipo": "texto",
+        "valores": {
+            "": "No aplica (en blanco por filtro)"
+        }
+    },
+    "Q_75": {
+        "descripcion": "Dígame, ¿cuántos años cumplidos tiene?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó"
+        }
+    },
+    "Q_76": {
+        "descripcion": "¿Cuál es su nivel de escolaridad? (ESPERE RESPUESTA)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Primaria incompleta\t",
+            "2.0": "Primaria completa\t",
+            "3.0": "Secundaria incompleta\t",
+            "4.0": "Secundaria completa\t",
+            "5.0": "Carrera comercial incompleta\t",
+            "6.0": "Carrera comercial completa\t",
+            "7.0": "Carrera técnica incompleta\t",
+            "8.0": "Carrera técnica completa\t",
+            "9.0": "Preparatoria incompleta\t",
+            "10.0": "Preparatoria completa",
+            "11.0": "Licenciatura incompleta",
+            "12.0": "Licenciatura completa",
+            "13.0": "Maestría incompleta",
+            "14.0": "Maestría completa",
+            "15.0": "Doctorado incompleto",
+            "16.0": "Doctorado completo",
+            "17.0": "Sin estudios",
+            "18.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_77": {
+        "descripcion": "¿Actualmente usted…",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Vive con su pareja en unión libre?\t",
+            "2.0": "está separada(o)?\t",
+            "3.0": "está divorciada(o)?\t",
+            "4.0": "está casada(o)?",
+            "5.0": "está soltera(o)?",
+            "6.0": "es viuda(o)?",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_78": {
+        "descripcion": "La gente algunas veces se describe a sí misma como de la clase baja, clase media, o clase alta, ¿usted se describiría como de…?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Clase alta",
+            "2.0": "Clase media alta\t",
+            "3.0": "Clase media\t",
+            "4.0": "Clase media baja",
+            "5.0": "Clase baja",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_79": {
+        "descripcion": "¿Cuál es su ocupación principal?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Empleada(o)",
+            "2.0": "Trabajador(a) por cuenta propia\t\t",
+            "3.0": "Empresaria(o)   \t",
+            "4.0": "Hogar",
+            "5.0": "Estudiante\t",
+            "6.0": "Jubilada(o)/Pensionada(o)\t\t",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_80_1": {
+        "descripcion": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Niñas(os))",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_80_2": {
+        "descripcion": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Personas adultas mayores)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_80_3": {
+        "descripcion": "En su hogar, ¿viven miembros de la familia que requieren de cuidados? (Personas con discapacidad)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_81": {
+        "descripcion": "¿Quién se encarga principalmente de los cuidados de las personas dentro de su hogar que me acaba de mencionar?",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Usted",
+            "2.0": "Un familiar: mujer",
+            "3.0": "Un familiar: hombre",
+            "4.0": "Una persona o servicios externos contratados",
+            "5.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_82": {
+        "descripcion": "Pensando en la persona que aporta la mayor parte del ingreso en este hogar, ¿cuál es su nivel de escolaridad? (ESPERE RESPUESTA)",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No aplica (en blanco por filtro)",
+            "1.0": "Primaria incompleta",
+            "2.0": "Primaria completa\t",
+            "3.0": "Secundaria incompleta\t",
+            "4.0": "Secundaria completa\t",
+            "5.0": "Carrera comercial incompleta\t",
+            "6.0": "Carrera comercial completa\t",
+            "7.0": "Carrera técnica incompleta\t",
+            "8.0": "Carrera técnica completa\t",
+            "9.0": "Preparatoria incompleta",
+            "10.0": "Preparatoria completa",
+            "11.0": "Licenciatura incompleta\t",
+            "12.0": "Licenciatura completa",
+            "13.0": "Maestría incompleta",
+            "14.0": "Maestría completa",
+            "15.0": "Doctorado incompleto",
+            "16.0": "Doctorado completo",
+            "17.0": "Sin estudios",
+            "18.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_83_1": {
+        "descripcion": "¿Su vivienda tiene… (Estufa de gas o eléctrica)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_83_2": {
+        "descripcion": "¿Su vivienda tiene… (Piso con material o acabado distinto a tierra o cemento)",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "T_Q_84_1": {
+        "descripcion": "En esta vivienda, ¿cuántos cuartos se usan para dormir sin contar pasillos, ni baños?  (No sabe/No contestó = 99) (Número de cuartos que se usan para dormir\t\t\t\t\t\t)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_84_2": {
+        "descripcion": "En esta vivienda, ¿cuántos cuartos se usan para dormir sin contar pasillos, ni baños?  (No sabe/No contestó = 99) (Número de cuartos en total )",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Q_85": {
+        "descripcion": "¿Cuántos baños completos con regadera y WC hay para uso exclusivo de los integrantes de su hogar?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó"
+        }
+    },
+    "Q_86": {
+        "descripcion": "Contando todos los focos que utiliza para iluminar su hogar, incluyendo los de techos, paredes y lámparas de buró o piso, dígame ¿cuántos focos tiene su vivienda?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "De 0 a 5 focos",
+            "2.0": "De 6 a 10 focos",
+            "3.0": "De 11 a 15 focos",
+            "4.0": "De 16 a 20 focos",
+            "5.0": "21 o más",
+            "6.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_87": {
+        "descripcion": "¿Cuántos automóviles o camionetas tienen en su hogar, incluyendo camionetas cerradas, o con cabina o caja?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó"
+        }
+    },
+    "Q_88": {
+        "descripcion": "Sin tomar en cuenta la conexión móvil que pudiera tener desde algún celular ¿este hogar cuenta con internet?",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Sí",
+            "2.0": "No",
+            "3.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_89": {
+        "descripcion": "De todas las personas de 14 años o más que viven en el hogar, ¿cuántas trabajaron en el último mes?",
+        "tipo": "texto",
+        "valores": {
+            "-2.0": "No sabe / No contestó"
+        }
+    },
+    "Q_90": {
+        "descripcion": "La vivienda que habita es…",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "Propia y totalmente pagada\t",
+            "2.0": "Propia y la está pagando\t",
+            "3.0": "Propia y está hipotecada\t",
+            "4.0": "Rentada o alquilada",
+            "5.0": "Prestada o la está cuidando\t",
+            "6.0": "Intestada o está en litigio",
+            "7.0": "No sabe/No contestó (NO LEER)"
+        }
+    },
+    "Q_91": {
+        "descripcion": "Para que mi coordinador pueda supervisar mi trabajo, ¿sería usted tan amable de decirme su teléfono (NO INSISTIR)",
+        "tipo": "texto",
+        "valores": {
+            "1": "No sabe / No contestó"
+        }
+    },
+    "T_Q_92_1": {
+        "descripcion": "Domicilio (Calle)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_92_2": {
+        "descripcion": "Domicilio (Número)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_92_3": {
+        "descripcion": "Domicilio (Colonia)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Q_94": {
+        "descripcion": "Municipio",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "El Salto",
+            "2.0": "Guadalajara",
+            "3.0": "San Pedro Tlaquepaque",
+            "4.0": "Tlajomulco de Zúñiga",
+            "5.0": "Tonalá",
+            "6.0": "Zapopan"
+        }
+    },
+    "Q_95": {
+        "descripcion": "Número de AGEB",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "Q_96": {
+        "descripcion": "Número de manzana",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_1": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Nadie en casa)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_2": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Desocupada)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_3": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Se negó a responder)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_4": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Cortó entrevista)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_5": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Residente temporal)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "T_Q_98_6": {
+        "descripcion": "Registro de intentos para lograr un caso efectivo (Perfil inadecuado)",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "SEXO": {
+        "descripcion": "Sexo de la persona encuestada",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No se puede determinar",
+            "1.0": "Hombre",
+            "2.0": "Mujer"
+        }
+    },
+    "CALIDAD_VIDA": {
+        "descripcion": "Niveles de calidad de vida",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No sabe / No contestó",
+            "1.0": "1-2",
+            "2.0": "3",
+            "3.0": "4-5"
+        }
+    },
+    "EDAD": {
+        "descripcion": "Rangos de edad",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No sabe / No contestó",
+            "1.0": "18-29",
+            "2.0": "30-44",
+            "3.0": "45-59",
+            "4.0": "60+"
+        }
+    },
+    "ESC": {
+        "descripcion": "Niveles de escolaridad",
+        "tipo": "texto",
+        "valores": {
+            "-1.0": "No sabe / No contestó",
+            "1.0": "Sec<",
+            "2.0": "Prep",
+            "3.0": "Univ+"
+        }
+    },
+    "IND_SE2024": {
+        "descripcion": "Total de puntos según el modelo para calcular el Nivel Socioeconómico con base en la AMAI 2022",
+        "tipo": "texto",
+        "valores": {}
+    },
+    "NSE2024": {
+        "descripcion": "Nivel Socioeconómico con base en la AMAI 2022",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "E",
+            "2.0": "D",
+            "3.0": "D+",
+            "4.0": "C-",
+            "5.0": "C",
+            "6.0": "C+",
+            "7.0": "A/B",
+            "8.0": "Sin datos suficientes"
+        }
+    },
+    "NSE2024_C": {
+        "descripcion": "Clasificación de Nivel Socioeconómico con base en la AMAI 2022",
+        "tipo": "texto",
+        "valores": {
+            "1.0": "D+/D/E",
+            "2.0": "C/C-",
+            "3.0": "A/B/C+",
+            "4.0": "SIN DATOS SUFICIENTES"
+        }
+    },
+    "FACTOR": {
+        "descripcion": "Factor de expansión / ponderador con información del Censo de Población y Vivienda de 2020 del INEGI",
+        "tipo": "texto",
+        "valores": {}
+    }
+}
